@@ -1,0 +1,36 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+*.log
+.DS_Store
+*.pem
+*.key
+*.sqlite
+*.sqlite-*
+__pycache__/
+*.py[cod]
+
+# Stock audio is installed locally with setup:music or DEFAULT_MUSIC_PATH.
+assets/music/
+
+# Generated standalone media, review captures, and local service configuration.
+standalone/**/*.zip
+standalone/*/out/
+standalone/*/reviews/
+standalone/*/public/*.wav
+standalone/*/public/*.alignment.json
+standalone/*/source/voice-*.json
+standalone/*/source/reference-*.jpg
+standalone/ripgrep/settings.json
+standalone/ripgrep/DELIVERY-SHA256.json
+
+# Private account reports and dated production/scheduling records.
+docs/instagram-learnings/
+docs/githubsignals-demo-first-plan.md
+docs/pixel-batch-2026-11-13.md
+docs/youtube-shorts-assessment-2026-11-12.md

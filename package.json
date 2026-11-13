@@ -1,0 +1,53 @@
+{
+  "name": "devloot-instagram-videos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "setup:browser": "playwright install chromium",
+    "test:render": "tsx scripts/verify-render.ts",
+    "test:music": "tsx scripts/verify-music.ts",
+    "setup:music": "tsx scripts/setup-music-library.ts",
+    "test:sprint-render": "tsx scripts/verify-sprint-render.ts",
+    "export:blog": "tsx scripts/export-blog.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "^10.1.10",
+    "@fontsource/barlow-condensed": "^5.2.0",
+    "@fontsource/ibm-plex-mono": "^5.2.0",
+    "@fontsource/ibm-plex-sans": "^5.2.0",
+    "@remotion/bundler": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "dotenv": "^17.0.0",
+    "fastify": "^5.0.0",
+    "lucide-react": "^0.468.0",
+    "marked": "^17.0.0",
+    "playwright": "^1.58.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.542",
+    "sanitize-html": "^2.17.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/sanitize-html": "^2.16.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "esbuild": "0.28.2",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "^4.1.12"
+  }
+}
