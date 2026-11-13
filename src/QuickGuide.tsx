@@ -1,0 +1,10 @@
+import { useEffect, useState } from 'react';
+import { BookOpen, Download } from 'lucide-react';
+import { quickGuideVersion, quickGuideInputs } from '../shared/quick-guide';
+import type { Project } from '../shared/types';
+const media=(file:string)=>'/artifacts/'+file.split('/').map(encodeURIComponent).join('/');
+export function QuickGuide({project,disabled,dirty,onGenerate}:{project:Project;disabled:boolean;dirty:boolean;onGenerate:()=>void}) {
+ const guide=project.quickGuides?.[0];const [current,setCurrent]=useState(false);
+ useEffect(()=>{let disposed=false;void crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify({version:quickGuideVersion,...quickGuideInputs(project)}))).then(buffer=>{if(!disposed)setCurrent(guide?.inputKey===[...new Uint8Array(buffer)].map(b=>b.toString(16).padStart(2,'0')).join(''));});return()=>{disposed=true;};},[project,guide]);
+ return <section className="blog-companion" aria-labelledby="guide-heading"><span className="eyebrow">COMMENT → REPO + GUIDE</span><h2 id="guide-heading"><BookOpen size={20}/> Quick-start guide</h2><p>Generated with each full video: what the repo helps with, first steps, and a practical caveat, with source links.</p><button className="button outline compact" disabled={disabled||project.settings.provider==='manual'||!project.settings.model} onClick={onGenerate}>{guide&&current&&!dirty?'Check current guide':'Generate guide only'}</button>{guide&&<div className="blog-draft"><h3>{guide.title}</h3><p>Comment keyword: {guide.keyword} · {current&&!dirty?'Matches current script':'Update needed'} · Review before sending</p><div className="blog-actions"><a href={media(guide.preview)} target="_blank" rel="noreferrer">Read guide</a><a href={media(guide.markdown)} download><Download size={14}/> Markdown</a><a href={media(guide.reply)} download>DM reply text</a><a href={media(guide.manifest)} download>Sources</a></div></div>}<p className="muted">Download the reply for manual use. Instagram automations send the repository and published guide links.</p></section>;
+}
