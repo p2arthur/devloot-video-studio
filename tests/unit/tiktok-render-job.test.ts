@@ -1,0 +1,30 @@
+import { beforeEach, expect, it, vi } from 'vitest';
+import type { Project } from '../../shared/types';
+const mocks = vi.hoisted(() => ({ busy: vi.fn(), project: vi.fn(), saveProject: vi.fn(), saveJob: vi.fn(), render: vi.fn(), voice: vi.fn(), script: vi.fn(), guide: vi.fn() }));
+vi.mock('../../server/quick-guide',()=>({ensureQuickGuide:mocks.guide}));
+vi.mock('../../server/store', () => ({ busy: mocks.busy, project: mocks.project, saveProject: mocks.saveProject, saveJob: mocks.saveJob }));
+vi.mock('../../server/render', () => ({ renderProject: mocks.render, captureProject: vi.fn() }));
+vi.mock('../../server/providers', () => ({ generateVoice: mocks.voice, generateScript: mocks.script }));
+vi.mock('../../server/production', () => ({ generateFullVideo: vi.fn() }));
+import { enqueue } from '../../server/jobs';
+beforeEach(() => {vi.resetAllMocks();mocks.guide.mockImplementation(async p=>p);});
+it('renders an unbranded copy using current narration without changing the project branding or buying speech', async () => {
+  const project = { id: 'project', settings: { brand: 'DEVLOOT' }, captures: {}, voice: { key: 'existing-voice' }, exports: [] } as unknown as Project;
+  mocks.project.mockReturnValue(project); mocks.busy.mockReturnValue(false);
+  mocks.render.mockResolvedValue({ id: 'copy', mode: 'final', video: 'copy.mp4' });
+  const job = enqueue('project', 'tiktok');
+  await vi.waitFor(() => expect(job.status).toBe('done'));
+  expect(mocks.render.mock.calls[0][0]).toMatchObject({ settings: { brand: '' }, voice: { key: 'existing-voice' } });
+  expect(mocks.render.mock.calls[0][1]).toBe('final');
+  expect(project.settings.brand).toBe('DEVLOOT');
+  expect(project.exports[0]).toMatchObject({ target: 'tiktok', mode: 'final' });
+  expect(mocks.voice).not.toHaveBeenCalled();
+});
+it('tags a reused unbranded export instead of losing its TikTok destination marker', async () => {
+  const project = { id: 'project', settings: { brand: 'DEVLOOT' }, captures: {}, exports: [{ id: 'copy', mode: 'final' }] } as unknown as Project;
+  mocks.project.mockReturnValue(project); mocks.busy.mockReturnValue(false);
+  mocks.render.mockImplementation(async p => p.exports[0]);
+  const job = enqueue('project', 'tiktok');
+  await vi.waitFor(() => expect(job.status).toBe('done'));
+  expect(project.exports).toHaveLength(1); expect(project.exports[0].target).toBe('tiktok');
+});
