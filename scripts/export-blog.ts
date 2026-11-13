@@ -1,0 +1,20 @@
+import { mkdir, copyFile, readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { config, artifacts } from '../server/config';
+// Read-only access avoids worker startup recovery or any changes to the studio database.
+import { DatabaseSync } from 'node:sqlite';
+import type { Project } from '../shared/types';
+import { blogInputKey } from '../server/blog';
+const [id,destination]=process.argv.slice(2);
+if (!id || !destination) throw new Error('Usage: npm run export:blog -- <project-id> <draft-directory>');
+const db=new DatabaseSync(path.join(config.data,'studio.sqlite'),{readOnly:true});
+const row=db.prepare('SELECT data FROM projects WHERE id=?').get(id);db.close();
+if (!row) throw new Error('Project not found');
+const p=JSON.parse(String(row.data)) as Project;
+const a=p.blogs?.find(a=>a.inputKey===blogInputKey(p));
+if (!a) throw new Error('Generate a current article draft first.');
+const target=path.resolve(destination,`${a.slug}-${a.id.slice(0,8)}`);await mkdir(target,{recursive:true});
+for (const file of [a.markdown,a.html,a.preview,a.ghost,a.manifest]) await copyFile(path.join(artifacts,file),path.join(target,path.basename(file)));
+const manifest=JSON.parse(await readFile(path.join(target,'manifest.json'),'utf8'));
+if (manifest.publication.published || manifest.publication.ghostDraftSaved) throw new Error('Unexpected publication metadata');
+console.log(`Local blog draft copied to ${target}\nNothing sent to Ghost.`);

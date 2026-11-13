@@ -1,0 +1,969 @@
+{
+  "id": "sprint-1",
+  "title": "Sprint 1 · First 20 TikToks",
+  "timezone": "America/Vancouver",
+  "audience": "English-speaking developers building web apps and side projects in North America",
+  "revision": 0,
+  "episodes": [
+    {
+      "id": "s1-01",
+      "number": 1,
+      "repo": "excalidraw/excalidraw",
+      "title": "Sketch an architecture diagram",
+      "pillar": "Build something visible",
+      "format": "result",
+      "plannedAt": "2026-11-11T09:00:00-07:00",
+      "angle": "Turn your architecture idea into a sketch. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn your architecture idea into a sketch.",
+          "headline": "IDEA → ARCHITECTURE SKETCH",
+          "visual": "Show a real three-box diagram, connect an arrow, then export the image."
+        },
+        {
+          "line": "Want to sketch how your app fits together?",
+          "headline": "IDEA → ARCHITECTURE SKETCH",
+          "visual": "Show a real three-box diagram, connect an arrow, then export the image."
+        },
+        {
+          "line": "Draw the system before you build it.",
+          "headline": "IDEA → ARCHITECTURE SKETCH",
+          "visual": "Show a real three-box diagram, connect an arrow, then export the image."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a real three-box diagram, connect an arrow, then export the image.",
+      "caveat": "Distinguish the hosted app from the editor package; collaboration is not automatically included in every embedding.",
+      "cta": "Comment \"arrow\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Sketch an architecture diagram with excalidraw. Repository: github.com/excalidraw/excalidraw\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/excalidraw/excalidraw/blob/701b901a0f1ba3d0b390d9cdf63d112e25abac4b/README.md",
+        "commit": "701b901a0f1ba3d0b390d9cdf63d112e25abac4b",
+        "checkedAt": "2026-11-08T22:26:56.160Z",
+        "license": "MIT",
+        "excerpt": "Features The Excalidraw editor (npm package) supports: 💯 Free &amp; open-source. 🎨 Infinite, canvas-based whiteboard. ✍️ Hand-drawn like style. 🌓 Dark mode. 🏗️ Customizable. 📷 Image support. 😀 Shape libraries support. 🌐 Localization (i18n) support. 🖼️ Export to PNG, SVG &amp; clipboard. 💾 Open format - export drawings as an .excalidraw json file. ⚒️ Wide range of tools - rectangle, circle, diamond, arrow, line, free-draw, eraser... ➡️ Arrow-binding &amp; labeled arrows. 🔙 Undo / Redo. 🔍 Zoom and panning support."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-02",
+      "number": 2,
+      "repo": "hoppscotch/hoppscotch",
+      "title": "Inspect an API response",
+      "pillar": "Remove development friction",
+      "format": "workflow",
+      "plannedAt": "2026-11-11T12:00:00-07:00",
+      "angle": "Inspect your API response before building the interface. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Inspect your API response before building the interface.",
+          "headline": "SEE WHAT YOUR API RETURNS",
+          "visual": "Record a request against a harmless sample endpoint and enlarge the response body."
+        },
+        {
+          "line": "Need to see what your API actually returns?",
+          "headline": "SEE WHAT YOUR API RETURNS",
+          "visual": "Record a request against a harmless sample endpoint and enlarge the response body."
+        },
+        {
+          "line": "Send a request and inspect the response.",
+          "headline": "SEE WHAT YOUR API RETURNS",
+          "visual": "Record a request against a harmless sample endpoint and enlarge the response body."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record a request against a harmless sample endpoint and enlarge the response body.",
+      "caveat": "Use synthetic data. Check browser networking requirements before recording; do not promise every endpoint works without configuration.",
+      "cta": "Comment \"request\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Inspect an API response with hoppscotch. Repository: github.com/hoppscotch/hoppscotch\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/hoppscotch/hoppscotch/blob/55908a76a1d0555c9bbb5d74244c14173df95b06/README.md",
+        "commit": "55908a76a1d0555c9bbb5d74244c14173df95b06",
+        "checkedAt": "2026-11-08T22:26:58.007Z",
+        "license": "MIT",
+        "excerpt": "Hoppscotch Open Source API Development Ecosystem Built with ❤︎ by contributors We highly recommend you take a look at the Hoppscotch Documentation to learn more about the app. Support Features ❤️ Lightweight: Crafted with minimalistic UI design. ⚡️ Fast: Send requests and get responses in real time. 🗄️ HTTP Methods: Request methods define the type of action you are requesting to be performed. GET - Requests retrieve resource information POST - The server creates a new entry in a database PUT - Updates an existing resource PATCH - Very similar to PUT but makes a partial update on a resource DELETE - Deletes resource or related component HEAD - Retrieve response headers identical to those of a GET request, but without the response body. CONNECT - Establishes a tunnel to the server identified by the target resource OPTIONS - Describe the communication options for the target resource TRACE - Performs a message loop-back test along the path to the target resource &lt;custom&gt; - Some APIs use custom request methods such as LIST. Type in your custom methods. 🌈 Theming: Customizable combinations for background, foreground, and accent colors — customize now. Choose a theme: System preference, Light, Dark, and Black Choose accent colors: Green, Teal, Blue, Indigo, Purple, Yellow, Orange, Red, and Pink Distraction-free Zen mode Customized themes are synced with your cloud/local session. 🔥 PWA: Install as a Progressive Web App on your device. Instant loading with Service Workers Offline support Low RAM/memory and CPU usage Add to Home Screen Desktop PWA 🚀 Request: Retrieve response from endpoint instantly. Choose method Enter URL Send Copy/share public \"Share URL\" Generate/copy request code snippets for 10+ languages and frameworks Import cURL Label requests 🔌 WebSocket: Establish full-duplex communication channels over a single TCP connection. 📡 Server-Sent Events: Receive a stream of updates from a server over an HTTP connection without resorting to polling. 🌩 Socket.IO: Send and Receive data with the SocketIO server. 🦟 MQTT: Subscribe and Publish to topics of an MQTT Broker. 🔮 GraphQL: GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. Set endpoint and get schema Multi-column docs Set custom request headers Query schema Get query response 🔐 Authorization: Allows to identify the end-user. None Basic Bearer Token "
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-03",
+      "number": 3,
+      "repo": "AykutSarac/jsoncrack.com",
+      "title": "Make nested JSON visible",
+      "pillar": "Remove development friction",
+      "format": "capability",
+      "plannedAt": "2026-11-11T15:00:00-07:00",
+      "angle": "Turn nested JSON into an interactive graph. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn nested JSON into an interactive graph.",
+          "headline": "JSON → INTERACTIVE GRAPH",
+          "visual": "Use synthetic nested JSON; show the corresponding graph and expand one branch."
+        },
+        {
+          "line": "Lost inside a deeply nested JSON response?",
+          "headline": "JSON → INTERACTIVE GRAPH",
+          "visual": "Use synthetic nested JSON; show the corresponding graph and expand one branch."
+        },
+        {
+          "line": "See your JSON as connected nodes.",
+          "headline": "JSON → INTERACTIVE GRAPH",
+          "visual": "Use synthetic nested JSON; show the corresponding graph and expand one branch."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Use synthetic nested JSON; show the corresponding graph and expand one branch.",
+      "caveat": "Do not generalize local-processing claims into a guarantee about every deployment or integration.",
+      "cta": "Comment \"graph\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Make nested JSON visible with jsoncrack.com. Repository: github.com/AykutSarac/jsoncrack.com\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/AykutSarac/jsoncrack.com/blob/a46d0d0adb098e12e577a083e87ead7f61f90098/README.md",
+        "commit": "a46d0d0adb098e12e577a083e87ead7f61f90098",
+        "checkedAt": "2026-11-08T22:27:00.017Z",
+        "license": "Apache-2.0",
+        "excerpt": "Visualize JSON into interactive graphs JSON Crack is a tool for visualizing JSON data in a structured, interactive graphs, making it easier to explore, format, and validate JSON. It offers features like converting JSON to other formats (CSV, YAML), generating JSON Schema, executing queries, and exporting visualizations as images. Designed for both readability and usability. Visualizer: Instantly convert JSON, YAML, CSV, and XML into interactive graphs or trees in dark or light mode. Convert: Seamlessly transform data formats, like JSON to CSV or XML to JSON, for easy sharing. Format &amp; Validate: Beautify and validate JSON, YAML, and CSV for clear and accurate data. Code Generation: Generate TypeScript interfaces, Golang structs, Kotlin data classes, Rust serde types, and JSON Schema. JSON Schema: Create and validate JSON Schema. Advanced Tools: Run jq and JSON path queries. Export Image: Download your visualization as PNG, JPEG, or SVG. Privacy: All data processing is local; nothing is stored on our servers."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-04",
+      "number": 4,
+      "repo": "louislam/uptime-kuma",
+      "title": "Monitor a side project",
+      "pillar": "Run useful tools yourself",
+      "format": "fit",
+      "plannedAt": "2026-11-11T18:00:00-07:00",
+      "angle": "Monitor your side project from your own server. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Monitor your side project from your own server.",
+          "headline": "UPTIME + STATUS PAGE",
+          "visual": "Show a demo monitor, its history, and a status page; distinguish sample status from a real outage."
+        },
+        {
+          "line": "Want a status page for your side project?",
+          "headline": "UPTIME + STATUS PAGE",
+          "visual": "Show a demo monitor, its history, and a status page; distinguish sample status from a real outage."
+        },
+        {
+          "line": "Track uptime and publish a status page.",
+          "headline": "UPTIME + STATUS PAGE",
+          "visual": "Show a demo monitor, its history, and a status page; distinguish sample status from a real outage."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a demo monitor, its history, and a status page; distinguish sample status from a real outage.",
+      "caveat": "Self-hosted means you must arrange hosting and upkeep. No claim of free infrastructure or guaranteed uptime.",
+      "cta": "Comment \"uptime\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Monitor a side project with uptime-kuma. Repository: github.com/louislam/uptime-kuma\n#DeveloperTools #GitHub #SelfHosted",
+      "source": {
+        "url": "https://github.com/louislam/uptime-kuma/blob/c64c6d950db9149b3f0d98daf76ab591bdaabe7c/README.md",
+        "commit": "c64c6d950db9149b3f0d98daf76ab591bdaabe7c",
+        "checkedAt": "2026-11-08T22:27:00.950Z",
+        "license": "MIT",
+        "excerpt": "⭐ Features Monitoring uptime for HTTP(s) / TCP / HTTP(s) Keyword / HTTP(s) Json Query / Websocket / Ping / DNS Record / Push / Steam Game Server / Docker Containers Fancy, Reactive, Fast UI/UX Notifications via Telegram, Discord, Gotify, Slack, Pushover, Email (SMTP), and 90+ notification services, click here for the full list 20-second intervals Multi Languages Multiple status pages Map status pages to specific domains Ping chart Certificate info Proxy support 2FA support"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-05",
+      "number": 5,
+      "repo": "carbon-app/carbon",
+      "title": "Make code worth sharing",
+      "pillar": "Build something visible",
+      "format": "result",
+      "plannedAt": "2026-11-12T12:00:00-07:00",
+      "angle": "Turn your code snippet into a shareable image. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn your code snippet into a shareable image.",
+          "headline": "CODE → SHAREABLE IMAGE",
+          "visual": "Show harmless sample code, change theme and padding, and export the resulting image."
+        },
+        {
+          "line": "Want a cleaner screenshot of your code?",
+          "headline": "CODE → SHAREABLE IMAGE",
+          "visual": "Show harmless sample code, change theme and padding, and export the resulting image."
+        },
+        {
+          "line": "Give your code snippet a readable frame.",
+          "headline": "CODE → SHAREABLE IMAGE",
+          "visual": "Show harmless sample code, change theme and padding, and export the resulting image."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show harmless sample code, change theme and padding, and export the resulting image.",
+      "caveat": "A code image does not replace accessible copyable source; mention the documented embed option when relevant.",
+      "cta": "Comment \"snippet\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Make code worth sharing with carbon. Repository: github.com/carbon-app/carbon\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/carbon-app/carbon/blob/3e9efcc506bdccb6d3834f66f30f8e883f80e49d/README.md",
+        "commit": "3e9efcc506bdccb6d3834f66f30f8e883f80e49d",
+        "checkedAt": "2026-11-08T22:27:02.947Z",
+        "license": "MIT",
+        "excerpt": "Usage Import There are a few different ways to import code into Carbon: Drop a file onto the editor Append a GitHub gist ID to the URL (e.g. carbon.now.sh/&lt;gist_id_goes_here&gt;) Or just start typing! Customization Once you've got all of your code into Carbon, you can customize your image by changing the syntax theme, background color, window theme, padding, shadows, fonts, and more. Exporting &amp; Sharing After you've customized your image you can share your snippet in a number of ways Create a saved snippet Sharing a saved snippet will automatically unfurl the image on platforms like Twitter and Slack. This lets users see your creation, while also giving them access to the source code via the link. Better yet, if you need to make an update, simply follow the link yourself to edit the snippet directly. To create a saved snippet: Login using the \"Sign in/Sign up\" button Edit as you normally would — your snippet will get saved automatically Copy the URL from your browser window and share away! Embed a snippet This is the recommended method for sharing Carbon on your own website or blog. Readers can even copy the code with the click of a button. You can embed any Carbon snippet in your website directly using the carbon.now.sh/embed URL. The \"Copy Menu\" lets you quickly copy the correct iFrame snippet, or the encoded URL for embedding on platforms like Medium. Finally, you can also embed saved snippets or GitHub gists using carbon.now.sh/embed/:id. Use the Tweet button The Tweet button will not only share the image on Twitter, but it will also correctly encode the alt text to ensure your images are accessible. However, if you want to tweet image yourself, please check out how to make your Twitter images accessible. Download the image directly Carbon supports downloading your image as a PNG and SVG. You can also click Export → Open to open your image directly in the browser. Finally, you can copy the Carbon image directly to your clipboard by going to Copy → Image. Installing Carbon for Desktop (Offline) If you are using Google Chrome, or another browser that supports Progressive Web Apps, you can install Carbon for use offline by: Visit carbon.now.sh Click your browser's settings menu Click \"Install Carbon...\""
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-06",
+      "number": 6,
+      "repo": "microsoft/playwright",
+      "title": "Inspect a failing browser test",
+      "pillar": "Remove development friction",
+      "format": "workflow",
+      "plannedAt": "2026-11-12T15:00:00-07:00",
+      "angle": "Inspect what happened before your browser test failed. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Inspect what happened before your browser test failed.",
+          "headline": "INSIDE A FAILED TEST",
+          "visual": "Record Trace Viewer on a deliberately failing local fixture; show the failed action and DOM snapshot."
+        },
+        {
+          "line": "Need more context than a failing test message?",
+          "headline": "INSIDE A FAILED TEST",
+          "visual": "Record Trace Viewer on a deliberately failing local fixture; show the failed action and DOM snapshot."
+        },
+        {
+          "line": "Follow a failed browser test through its trace.",
+          "headline": "INSIDE A FAILED TEST",
+          "visual": "Record Trace Viewer on a deliberately failing local fixture; show the failed action and DOM snapshot."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record Trace Viewer on a deliberately failing local fixture; show the failed action and DOM snapshot.",
+      "caveat": "Trace capture must be configured. Do not claim all test failures become obvious or that the project was benchmarked.",
+      "cta": "Comment \"trace\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Inspect a failing browser test with playwright. Repository: github.com/microsoft/playwright\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/microsoft/playwright/blob/84e2bdcaa5a6e4a9e8afcbe8b1bca4ff8a8cb69a/README.md",
+        "commit": "84e2bdcaa5a6e4a9e8afcbe8b1bca4ff8a8cb69a",
+        "checkedAt": "2026-11-08T22:27:04.465Z",
+        "license": "Apache-2.0",
+        "excerpt": "Playwright Test Playwright Test is a full-featured test runner built for end-to-end testing. It runs tests across Chromium, Firefox, and WebKit with full browser isolation, auto-waiting, and web-first assertions. Install npm init playwright@latest Or add manually: npm i -D @playwright/test npx playwright install Write a test import { test, expect } from '@playwright/test'; test('has title', async ({ page }) =&gt; { await page.goto('https://playwright.dev/'); await expect(page).toHaveTitle(/Playwright/); }); test('get started link', async ({ page }) =&gt; { await page.goto('https://playwright.dev/'); await page.getByRole('link', { name: 'Get started' }).click(); await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible(); }); Run tests npx playwright test Tests run in parallel across all configured browsers, in headless mode by default. Each test gets a fresh browser context — full isolation with near-zero overhead. Key capabilities Auto-wait and web-first assertions. No artificial timeouts. Playwright waits for elements to be actionable, and assertions automatically retry until conditions are met. Locators. Find elements with resilient locators that mirror how users see the page: page.getByRole('button', { name: 'Submit' }) page.getByLabel('Email') page.getByPlaceholder('Search...') page.getByTestId('login-form') Test isolation. Each test runs in its own browser context — equivalent to a fresh browser profile. Save authentication state once and reuse it across tests: // Save state after login await page.context().storageState({ path: 'auth.json' }); // Reuse in other tests test.use({ storageState: 'auth.json' }); Tracing. Capture execution traces, screenshots, and videos on failure. Inspect every action, DOM snapshot, network request, and console message in the Trace Viewer: // playwright.config.ts export default defineConfig({ use: { trace: 'on-first-retry', }, }); npx playwright show-trace trace.zip Parallelism. Tests run in parallel by default across all configured browsers. Full testing documentation"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-07",
+      "number": 7,
+      "repo": "sxyazi/yazi",
+      "title": "Preview files inside a terminal",
+      "pillar": "Remove development friction",
+      "format": "capability",
+      "plannedAt": "2026-11-12T18:00:00-07:00",
+      "angle": "Preview images while browsing files in your terminal. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Preview images while browsing files in your terminal.",
+          "headline": "FILE PREVIEWS IN YOUR TERMINAL",
+          "visual": "Record file navigation and a supported image preview using a disposable sample folder."
+        },
+        {
+          "line": "Want file previews inside your terminal?",
+          "headline": "FILE PREVIEWS IN YOUR TERMINAL",
+          "visual": "Record file navigation and a supported image preview using a disposable sample folder."
+        },
+        {
+          "line": "Browse your files without leaving the terminal.",
+          "headline": "FILE PREVIEWS IN YOUR TERMINAL",
+          "visual": "Record file navigation and a supported image preview using a disposable sample folder."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record file navigation and a supported image preview using a disposable sample folder.",
+      "caveat": "The README calls Yazi public beta and warns of breaking changes; image behavior depends on terminal support.",
+      "cta": "Comment \"terminal\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Preview files inside a terminal with yazi. Repository: github.com/sxyazi/yazi\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/sxyazi/yazi/blob/6882e1ac279b3df2722aaa0ab5dc049ce02d21eb/README.md",
+        "commit": "6882e1ac279b3df2722aaa0ab5dc049ce02d21eb",
+        "checkedAt": "2026-11-08T22:27:06.342Z",
+        "license": "MIT",
+        "excerpt": "Yazi - ⚡️ Blazing Fast Terminal File Manager Yazi (means \"duck\") is a terminal file manager written in Rust, based on non-blocking async I/O. It aims to provide an efficient, user-friendly, and customizable file management experience. 💡 A new article explaining its internal workings: Why is Yazi Fast? 🚀 Full Asynchronous Support: All I/O operations are asynchronous, CPU tasks are spread across multiple threads, making the most of available resources. 💪 Powerful Async Task Scheduling and Management: Provides real-time progress updates, task cancellation, and internal task priority assignment. 🖼️ Built-in Support for Multiple Image Protocols: Also integrated with Überzug++ and Chafa, covering almost all terminals. 🌟 Built-in Code Highlighting and Image Decoding: Combined with the pre-loading mechanism, greatly accelerates image and normal file loading. 🔌 Concurrent Plugin System: UI plugins (rewriting most of the UI), functional plugins, custom previewer/preloader/spotter/fetcher; Just some pieces of Lua. ☁️ Virtual Filesystem: Remote file management, custom VFS provider, custom search engines. 📡 Data Distribution Service: Built on a client-server architecture (no additional server process required), integrated with a Lua-based publish-subscribe model, achieving cross-instance communication and state persistence. 📦 Package Manager: Install plugins and themes with one command, keeping them up-to-date, or pin them to a specific version. 🧰 Integration with ripgrep, fd, fzf, zoxide, Rclone 💫 Vim-like input/pick/confirm/which/notify component, auto-completion for cd paths 🏷️ Multi-Tab Support, Cross-directory selection, Scrollable Preview (for videos, PDFs, archives, code, directories, etc.) 🔄 Bulk Rename/Create, Archive Extraction, Visual Mode, File Chooser, Git Integration, Mount Manager 🎨 Theme System, Mouse Support, Drag and Drop, Trash Bin, Custom Layouts, CSI u, OSC 52, CSI 2031 ... and more! https://github.com/sxyazi/yazi/assets/17523360/92ff23fa-0cd5-4f04-b387-894c12265cc7"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-08",
+      "number": 8,
+      "repo": "immich-app/immich",
+      "title": "Plan a self-hosted photo library",
+      "pillar": "Run useful tools yourself",
+      "format": "fit",
+      "plannedAt": "2026-11-12T09:00:00-07:00",
+      "angle": "Host your photo library and plan your backups. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Host your photo library and plan your backups.",
+          "headline": "YOUR PHOTO LIBRARY · YOUR SERVER",
+          "visual": "Show the official demo with sample photos; show the pinned README backup warning."
+        },
+        {
+          "line": "Want to manage photos on your own server?",
+          "headline": "YOUR PHOTO LIBRARY · YOUR SERVER",
+          "visual": "Show the official demo with sample photos; show the pinned README backup warning."
+        },
+        {
+          "line": "Explore self-hosted photos with a backup plan.",
+          "headline": "YOUR PHOTO LIBRARY · YOUR SERVER",
+          "visual": "Show the official demo with sample photos; show the pinned README backup warning."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show the official demo with sample photos; show the pinned README backup warning.",
+      "caveat": "The README explicitly recommends a 3-2-1 backup plan. Do not describe the app alone as a complete backup strategy.",
+      "cta": "Comment \"photos\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Plan a self-hosted photo library with immich. Repository: github.com/immich-app/immich\n#DeveloperTools #GitHub #SelfHosted",
+      "source": {
+        "url": "https://github.com/immich-app/immich/blob/87ef895041e160aef4f61f2d7af1ad3f8e38827d/README.md",
+        "commit": "87ef895041e160aef4f61f2d7af1ad3f8e38827d",
+        "checkedAt": "2026-11-08T22:27:07.634Z",
+        "license": "AGPL-3.0",
+        "excerpt": "High performance self-hosted photo and video management solution Català Español Français Italiano 日本語 한국어 Deutsch Nederlands Türkçe 简体中文 正體中文 Українська Русский Български Polski Português Brasileiro Svenska العربية Tiếng Việt ภาษาไทย മലയാളം [!WARNING] ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos! [!NOTE] You can find the main documentation, including installation guides, at https://immich.app/."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-09",
+      "number": 9,
+      "repo": "mermaid-js/mermaid",
+      "title": "Keep diagrams with your docs",
+      "pillar": "Build something visible",
+      "format": "result",
+      "plannedAt": "2026-11-13T15:00:00-07:00",
+      "angle": "Turn a text description into a diagram. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn a text description into a diagram.",
+          "headline": "TEXT → DIAGRAM",
+          "visual": "Use the official editor to render a short supported flowchart, then change one label."
+        },
+        {
+          "line": "Want diagrams you can keep with your docs?",
+          "headline": "TEXT → DIAGRAM",
+          "visual": "Use the official editor to render a short supported flowchart, then change one label."
+        },
+        {
+          "line": "Describe a flow and see the diagram.",
+          "headline": "TEXT → DIAGRAM",
+          "visual": "Use the official editor to render a short supported flowchart, then change one label."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Use the official editor to render a short supported flowchart, then change one label.",
+      "caveat": "Use a documented diagram type; do not promise arbitrary prose becomes an accurate architecture automatically.",
+      "cta": "Comment \"diagram\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Keep diagrams with your docs with mermaid. Repository: github.com/mermaid-js/mermaid\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/mermaid-js/mermaid/blob/a0fd6b8cee272d47d39c0b6bfdf6d2283efa9a49/README.md",
+        "commit": "a0fd6b8cee272d47d39c0b6bfdf6d2283efa9a49",
+        "checkedAt": "2026-11-08T22:27:09.669Z",
+        "license": "MIT",
+        "excerpt": "About Mermaid is a JavaScript-based diagramming and charting tool that uses Markdown-inspired text definitions and a renderer to create and modify complex diagrams. The main purpose of Mermaid is to help documentation catch up with development. Doc-Rot is a Catch-22 that Mermaid helps to solve. Diagramming and documentation costs precious developer time and gets outdated quickly. But not having diagrams or docs ruins productivity and hurts organizational learning. Mermaid addresses this problem by enabling users to create easily modifiable diagrams. It can also be made part of production scripts (and other pieces of code). Mermaid allows even non-programmers to easily create detailed diagrams through the Mermaid Live Editor. For video tutorials, visit our Tutorials page. Use Mermaid with your favorite applications, check out the list of Integrations and Usages of Mermaid. You can also use Mermaid within GitHub as well many of your other favorite applications—check out the list of Integrations and Usages of Mermaid. For a more detailed introduction to Mermaid and some of its more basic uses, look to the Beginner's Guide, Usage and Tutorials. Our PR Visual Regression Testing is powered by Argos with their generous Open Source plan. It makes the process of reviewing PRs with visual changes a breeze. In our release process we rely heavily on visual regression tests using applitools. Applitools is a great service which has been easy to use and integrate with our tests."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-10",
+      "number": 10,
+      "repo": "usebruno/bruno",
+      "title": "Version API collections with Git",
+      "pillar": "Remove development friction",
+      "format": "workflow",
+      "plannedAt": "2026-11-13T18:00:00-07:00",
+      "angle": "Keep your API collections beside your code. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Keep your API collections beside your code.",
+          "headline": "API COLLECTIONS IN GIT",
+          "visual": "Show a sample local collection and a small readable Git diff."
+        },
+        {
+          "line": "Want to review API collections in Git?",
+          "headline": "API COLLECTIONS IN GIT",
+          "visual": "Show a sample local collection and a small readable Git diff."
+        },
+        {
+          "line": "Track API request changes with your project.",
+          "headline": "API COLLECTIONS IN GIT",
+          "visual": "Show a sample local collection and a small readable Git diff."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a sample local collection and a small readable Git diff.",
+      "caveat": "The README distinguishes commercial versions. Local collections do not mean outgoing API requests stay on your device.",
+      "cta": "Comment \"collection\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Version API collections with Git with bruno. Repository: github.com/usebruno/bruno\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/usebruno/bruno/blob/1982a7b1bfa865194292bd08d0fa9e090ae89b4a/readme.md",
+        "commit": "1982a7b1bfa865194292bd08d0fa9e090ae89b4a",
+        "checkedAt": "2026-11-08T22:27:11.509Z",
+        "license": "MIT",
+        "excerpt": "Bruno - Opensource IDE for exploring and testing APIs. English | Українська | Русский | Türkçe | Deutsch | Français | Português (BR) | 한국어 | বাংলা | Español | Italiano | Română | Polski | 简体中文 | 正體中文 | العربية | 日本語 | ქართული | Nederlands | فارسی | हिन्दी Bruno is a new and innovative API client, aimed at revolutionizing the status quo represented by Postman and similar tools out there. Bruno stores your collections directly in a folder on your filesystem. We use a plain text markup language, Bru, to save information about API requests. You can use Git or any version control of your choice to collaborate over your API collections. Bruno is offline-only. There are no plans to add cloud-sync to Bruno, ever. We value your data privacy and believe it should stay on your device. Read our long-term vision here Download Bruno 📢 Watch our recent talk at India FOSS 3.0 Conference here"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-11",
+      "number": 11,
+      "repo": "localsend/localsend",
+      "title": "Move files between nearby devices",
+      "pillar": "Remove development friction",
+      "format": "capability",
+      "plannedAt": "2026-11-13T09:00:00-07:00",
+      "angle": "Send files between devices on your local network. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Send files between devices on your local network.",
+          "headline": "NEARBY DEVICES · LOCAL TRANSFER",
+          "visual": "Record a small non-sensitive file sent between two devices on the same network."
+        },
+        {
+          "line": "Moving a file between your phone and computer?",
+          "headline": "NEARBY DEVICES · LOCAL TRANSFER",
+          "visual": "Record a small non-sensitive file sent between two devices on the same network."
+        },
+        {
+          "line": "Share a file with a nearby device.",
+          "headline": "NEARBY DEVICES · LOCAL TRANSFER",
+          "visual": "Record a small non-sensitive file sent between two devices on the same network."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record a small non-sensitive file sent between two devices on the same network.",
+      "caveat": "Firewall rules and router AP isolation can affect discovery; verify the network before filming.",
+      "cta": "Comment \"transfer\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Move files between nearby devices with localsend. Repository: github.com/localsend/localsend\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/localsend/localsend/blob/8476c091c5a107e4507b6b3ec0cb15a069e857b5/README.md",
+        "commit": "8476c091c5a107e4507b6b3ec0cb15a069e857b5",
+        "checkedAt": "2026-11-08T22:27:13.414Z",
+        "license": "Apache-2.0",
+        "excerpt": "LocalSend Homepage • Discord • GitHub • Codeberg English (Default) • 中文 LocalSend is a free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection. About Sponsors Screenshots Download How It Works Dependency Hierarchy Getting Started Command Line Interface Contributing Translation Bug Fixes and Improvements Troubleshooting Building Android iOS macOS Windows Linux"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-12",
+      "number": 12,
+      "repo": "AppFlowy-IO/AppFlowy",
+      "title": "Explore a customizable workspace",
+      "pillar": "Run useful tools yourself",
+      "format": "fit",
+      "plannedAt": "2026-11-13T12:00:00-07:00",
+      "angle": "Explore a workspace you can customize yourself. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Explore a workspace you can customize yourself.",
+          "headline": "A WORKSPACE YOU CAN CUSTOMIZE",
+          "visual": "Show a documented page or database view and explain one specific personal-project use case."
+        },
+        {
+          "line": "Want more control over your workspace?",
+          "headline": "A WORKSPACE YOU CAN CUSTOMIZE",
+          "visual": "Show a documented page or database view and explain one specific personal-project use case."
+        },
+        {
+          "line": "Put your workspace requirements before the feature list.",
+          "headline": "A WORKSPACE YOU CAN CUSTOMIZE",
+          "visual": "Show a documented page or database view and explain one specific personal-project use case."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a documented page or database view and explain one specific personal-project use case.",
+      "caveat": "Verify which features belong to local, self-hosted, cloud, and AI configurations before making privacy or cost claims.",
+      "cta": "Comment \"workspace\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Explore a customizable workspace with AppFlowy. Repository: github.com/AppFlowy-IO/AppFlowy\n#DeveloperTools #GitHub #SelfHosted",
+      "source": {
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md",
+        "commit": "8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93",
+        "checkedAt": "2026-11-08T22:27:15.292Z",
+        "license": "AGPL-3.0",
+        "excerpt": "AppFlowy ⭐️ The Open Source Alternative To Notion ⭐️ AppFlowy is the AI workspace where you achieve more without losing control of your data Website • Forum • Discord • Reddit • Twitter"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-13",
+      "number": 13,
+      "repo": "heyform/heyform",
+      "title": "Build a conversational form",
+      "pillar": "Build something visible",
+      "format": "result",
+      "plannedAt": "2026-11-14T18:00:00-07:00",
+      "angle": "Turn your questions into a conversational form. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn your questions into a conversational form.",
+          "headline": "QUESTIONS → CONVERSATIONAL FORM",
+          "visual": "Show a short sample feedback form with two supported input types and preview it."
+        },
+        {
+          "line": "Want your form to feel like a conversation?",
+          "headline": "QUESTIONS → CONVERSATIONAL FORM",
+          "visual": "Show a short sample feedback form with two supported input types and preview it."
+        },
+        {
+          "line": "Build a form one question at a time.",
+          "headline": "QUESTIONS → CONVERSATIONAL FORM",
+          "visual": "Show a short sample feedback form with two supported input types and preview it."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a short sample feedback form with two supported input types and preview it.",
+      "caveat": "Check hosting and feature requirements; do not promise improved conversion or unlimited free hosted usage.",
+      "cta": "Comment \"form\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Build a conversational form with heyform. Repository: github.com/heyform/heyform\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/heyform/heyform/blob/18d9c2fc531c2a43c0561475160670babacb5f5e/README.md",
+        "commit": "18d9c2fc531c2a43c0561475160670babacb5f5e",
+        "checkedAt": "2026-11-08T22:27:17.014Z",
+        "license": "AGPL-3.0",
+        "excerpt": "Open-source form builder, built for small business success Website | Documentation | Blog"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-14",
+      "number": 14,
+      "repo": "mockoon/mockoon",
+      "title": "Work with a mock API",
+      "pillar": "Remove development friction",
+      "format": "workflow",
+      "plannedAt": "2026-11-14T09:00:00-07:00",
+      "angle": "Build your interface against a mock API. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Build your interface against a mock API.",
+          "headline": "BUILD WITH A MOCK API",
+          "visual": "Record a local mock endpoint and a sample response, then show the consuming local UI."
+        },
+        {
+          "line": "Waiting for an API before building your interface?",
+          "headline": "BUILD WITH A MOCK API",
+          "visual": "Record a local mock endpoint and a sample response, then show the consuming local UI."
+        },
+        {
+          "line": "Give your interface a sample API response.",
+          "headline": "BUILD WITH A MOCK API",
+          "visual": "Record a local mock endpoint and a sample response, then show the consuming local UI."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record a local mock endpoint and a sample response, then show the consuming local UI.",
+      "caveat": "Label it a mock. A successful mock request does not prove the production backend works.",
+      "cta": "Comment \"mock\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Work with a mock API with mockoon. Repository: github.com/mockoon/mockoon\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/mockoon/mockoon/blob/b456e370ad223e34ac62572a54590c4229e2380e/README.md",
+        "commit": "b456e370ad223e34ac62572a54590c4229e2380e",
+        "checkedAt": "2026-11-08T22:27:18.030Z",
+        "license": "MIT",
+        "excerpt": "Features Mockoon offers many features: Unlimited number of mock local servers and routes CLI to run your mock in headless environments, CI, etc. Complete control on routes definition: HTTP methods and statuses, regex paths, file serving, custom headers, etc. OpenAPI compatibility Record/logs of all entering and forwarded requests JSON templating Proxy forwarding mode HTTPS support You can check the complete list on the website."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-15",
+      "number": 15,
+      "repo": "charmbracelet/vhs",
+      "title": "Make repeatable terminal demos",
+      "pillar": "Build something visible",
+      "format": "capability",
+      "plannedAt": "2026-11-14T12:00:00-07:00",
+      "angle": "Write a repeatable terminal demo as a script. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Write a repeatable terminal demo as a script.",
+          "headline": "TERMINAL DEMOS YOU CAN REPEAT",
+          "visual": "Show a safe prerecorded terminal sequence alongside its short tape file; keep commands out of narration."
+        },
+        {
+          "line": "Recording the same terminal demo again?",
+          "headline": "TERMINAL DEMOS YOU CAN REPEAT",
+          "visual": "Show a safe prerecorded terminal sequence alongside its short tape file; keep commands out of narration."
+        },
+        {
+          "line": "Turn terminal actions into a reusable recording.",
+          "headline": "TERMINAL DEMOS YOU CAN REPEAT",
+          "visual": "Show a safe prerecorded terminal sequence alongside its short tape file; keep commands out of narration."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a safe prerecorded terminal sequence alongside its short tape file; keep commands out of narration.",
+      "caveat": "VHS requires ttyd and FFmpeg. A scripted recording is not proof of an unedited live workflow.",
+      "cta": "Comment \"tape\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Make repeatable terminal demos with vhs. Repository: github.com/charmbracelet/vhs\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/charmbracelet/vhs/blob/24fa2254a9806091e6ee6a980e9f3bcfe0a9ba53/README.md",
+        "commit": "24fa2254a9806091e6ee6a980e9f3bcfe0a9ba53",
+        "checkedAt": "2026-11-08T22:27:19.148Z",
+        "license": "MIT",
+        "excerpt": "VHS Command Reference [!NOTE] You can view all VHS documentation on the command line with vhs manual. There are a few basic types of VHS commands: Output &lt;path&gt;: specify file output Require &lt;program&gt;: specify required programs for tape file Set &lt;Setting&gt; Value: set recording settings Type \"&lt;characters&gt;\": emulate typing Left Right Up Down: arrow keys Backspace Enter Tab Space: special keys ScrollUp ScrollDown: scroll terminal viewport Ctrl[+Alt][+Shift]+&lt;char&gt;: press control + key and/or modifier Sleep &lt;time&gt;: wait for a certain amount of time Wait[+Screen][+Line] /regex/: wait for specific conditions Hide: hide commands from output Show: stop hiding commands from output Screenshot: screenshot the current frame Copy/Paste: copy and paste text from clipboard. Source: source commands from another tape Env &lt;Key&gt; Value: set environment variables Output The Output command allows you to specify the location and file format of the render. You can specify more than one output in a tape file which will render them to the respective locations. Output out.gif Output out.mp4 Output out.webm Output frames/ # a directory of frames as a PNG sequence Require The Require command allows you to specify dependencies for your tape file. These are useful to fail early if a required program is missing from the $PATH, and it is certain that the VHS execution will not work as expected. Require commands must be defined at the top of a tape file, before any non- setting or non-output command. # A tape file that requires gum and glow to be in the $PATH Require gum Require glow Settings The Set command allows you to change global aspects of the terminal, such as the font settings, window dimensions, and GIF output location. Setting must be administered at the top of the tape file. Any setting (except TypingSpeed) applied after a non-setting or non-output command will be ignored. Set Shell Set the shell with the Set Shell &lt;shell&gt; command Set Shell fish Set Font Size Set the font size with the Set FontSize &lt;number&gt; command. Set FontSize 10 Set FontSize 20 Set FontSize 40 Set Font Family Set the font family with the Set FontFamily \"&lt;font&gt;\" command Set FontFamily \"Monoflow\" Set Width Set the width of the terminal with the Set Width command. Set Width 300 Set Height Set the height of the terminal with the Set Height command. Set Heig"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-16",
+      "number": 16,
+      "repo": "appwrite/appwrite",
+      "title": "Choose your backend deployment",
+      "pillar": "Run useful tools yourself",
+      "format": "fit",
+      "plannedAt": "2026-11-14T15:00:00-07:00",
+      "angle": "Choose how you host your application backend. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Choose how you host your application backend.",
+          "headline": "BACKEND SERVICES · HOSTING CHOICE",
+          "visual": "Show documented Auth, Databases, and Storage views using an official demo or your own sample project."
+        },
+        {
+          "line": "Want backend services with a self-hosting option?",
+          "headline": "BACKEND SERVICES · HOSTING CHOICE",
+          "visual": "Show documented Auth, Databases, and Storage views using an official demo or your own sample project."
+        },
+        {
+          "line": "Plan your backend around the services you need.",
+          "headline": "BACKEND SERVICES · HOSTING CHOICE",
+          "visual": "Show documented Auth, Databases, and Storage views using an official demo or your own sample project."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show documented Auth, Databases, and Storage views using an official demo or your own sample project.",
+      "caveat": "Distinguish managed Cloud plans from self-hosting and infrastructure costs. Do not say free backend in one command.",
+      "cta": "Comment \"backend\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Choose your backend deployment with appwrite. Repository: github.com/appwrite/appwrite\n#DeveloperTools #GitHub #SelfHosted",
+      "source": {
+        "url": "https://github.com/appwrite/appwrite/blob/74b1ed2bce0c245a7aa3580557cc291a96a20837/README.md",
+        "commit": "74b1ed2bce0c245a7aa3580557cc291a96a20837",
+        "checkedAt": "2026-11-08T22:28:25.526Z",
+        "license": "BSD-3-Clause",
+        "excerpt": "Products Appwrite Auth - Authenticate users securely with email, SMS, OAuth, anonymous sessions, and magic URLs. Appwrite Databases - Model, query, and scale with Appwrite databases or managed PostgreSQL and MySQL, so you can match your use case and team needs. Appwrite Storage - Store files with compression, encryption, image transformations, and access control. Appwrite Functions - Deploy serverless functions with secure isolated runtimes and event-driven execution. Appwrite Sites - Deploy static, SSR, and CSR frontends from Git with instant previews and Appwrite behind them. Appwrite Messaging - Send email, SMS, and push notifications through a unified messaging service. Appwrite Firewall - Protect apps with traffic rules, abuse controls, and edge security for every project. Appwrite Realtime - Subscribe and react to events across your project as they happen. Appwrite MCP - Connect agents to your Appwrite project, APIs, and docs. MCP is included on Cloud, with no local install required."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-17",
+      "number": 17,
+      "repo": "slidevjs/slidev",
+      "title": "Make slides from Markdown",
+      "pillar": "Build something visible",
+      "format": "result",
+      "plannedAt": "2026-11-15T09:00:00-07:00",
+      "angle": "Turn your Markdown into presentation slides. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Turn your Markdown into presentation slides.",
+          "headline": "MARKDOWN → PRESENTATION",
+          "visual": "Record a local sample deck changing from Markdown to a slide with a highlighted code block."
+        },
+        {
+          "line": "Want to write slides in your code editor?",
+          "headline": "MARKDOWN → PRESENTATION",
+          "visual": "Record a local sample deck changing from Markdown to a slide with a highlighted code block."
+        },
+        {
+          "line": "Build a developer talk from Markdown.",
+          "headline": "MARKDOWN → PRESENTATION",
+          "visual": "Record a local sample deck changing from Markdown to a slide with a highlighted code block."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Record a local sample deck changing from Markdown to a slide with a highlighted code block.",
+      "caveat": "PDF, image, and PPTX export are documented; verify fidelity before promising identical interactive exports.",
+      "cta": "Comment \"slides\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Make slides from Markdown with slidev. Repository: github.com/slidevjs/slidev\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/slidevjs/slidev/blob/437f139ccd4c8482a193b217922e7800a5b3baec/README.md",
+        "commit": "437f139ccd4c8482a193b217922e7800a5b3baec",
+        "checkedAt": "2026-11-08T22:27:21.256Z",
+        "license": "MIT",
+        "excerpt": "Features 📝 Markdown-based - focus on content and use your favorite editor 🧑‍💻 Developer Friendly - built-in code highlighting, live coding, etc. 🎨 Themable - theme can be shared and used with npm packages 🌈 Stylish - on-demand utilities via UnoCSS. 🤹 Interactive - embedding Vue components seamlessly 🎙 Presenter Mode - use another window, or even your phone to control your slides 🎨 Drawing - draw and annotate on your slides 🧮 LaTeX - built-in LaTeX math equations support 📰 Diagrams - creates diagrams using textual descriptions with Mermaid 🌟 Icons - access to icons from any icon set directly 💻 Editor - integrated editor, or the VSCode extension 🎥 Recording - built-in recording and camera view 📤 Portable - export into PDF, PNGs, or PPTX ⚡️ Fast - instant reloading powered by Vite 🛠 Hackable - using Vite plugins, Vue components, or any npm packages"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-18",
+      "number": 18,
+      "repo": "sharkdp/bat",
+      "title": "Read source files in the terminal",
+      "pillar": "Remove development friction",
+      "format": "workflow",
+      "plannedAt": "2026-11-15T12:00:00-07:00",
+      "angle": "Read terminal files with syntax highlighting. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Read terminal files with syntax highlighting.",
+          "headline": "READ FILES WITH MORE CONTEXT",
+          "visual": "Show a synthetic file with syntax highlighting and the documented Git sidebar."
+        },
+        {
+          "line": "Want readable source previews in your terminal?",
+          "headline": "READ FILES WITH MORE CONTEXT",
+          "visual": "Show a synthetic file with syntax highlighting and the documented Git sidebar."
+        },
+        {
+          "line": "See syntax and Git changes beside your file.",
+          "headline": "READ FILES WITH MORE CONTEXT",
+          "visual": "Show a synthetic file with syntax highlighting and the documented Git sidebar."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show a synthetic file with syntax highlighting and the documented Git sidebar.",
+      "caveat": "Paging and terminal support vary. Do not claim it changes or fixes the underlying file.",
+      "cta": "Comment \"syntax\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Read source files in the terminal with bat. Repository: github.com/sharkdp/bat\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/sharkdp/bat/blob/6561174ab86c5ad59cf246758010034166e950a0/README.md",
+        "commit": "6561174ab86c5ad59cf246758010034166e950a0",
+        "checkedAt": "2026-11-08T22:27:23.030Z",
+        "license": "Apache-2.0",
+        "excerpt": "A cat(1) clone with syntax highlighting and Git integration. Key Features • How To Use • Installation • Customization • Project goals, alternatives [English] [中文] [日本語] [한국어] [Русский] Syntax highlighting bat supports syntax highlighting for a large number of programming and markup languages: Git integration bat communicates with git to show modifications with respect to the index (see left sidebar): Show non-printable characters You can use the -A/--show-all option to show and highlight non-printable characters: Automatic paging By default, bat pipes its own output to a pager (e.g. less) if the output is too large for one screen. If you would rather bat work like cat all the time (never page output), you can set --paging=never as an option, either on the command line or in your configuration file. If you intend to alias cat to bat in your shell configuration, you can use alias cat='bat --paging=never' to preserve the default behavior. File concatenation Even with a pager set, you can still use bat to concatenate files :wink:. Whenever bat detects a non-interactive terminal (i.e. when you pipe into another process or into a file), bat will act as a drop-in replacement for cat and fall back to printing the plain file contents, regardless of the --pager option's value."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-19",
+      "number": 19,
+      "repo": "jesseduffield/lazygit",
+      "title": "Stage only the lines you need",
+      "pillar": "Remove development friction",
+      "format": "capability",
+      "plannedAt": "2026-11-15T15:00:00-07:00",
+      "angle": "Stage individual lines from a terminal interface. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Stage individual lines from a terminal interface.",
+          "headline": "STAGE ONLY THE LINES YOU NEED",
+          "visual": "Use a disposable Git repo; show the diff, select a subset of lines, and inspect the staged result."
+        },
+        {
+          "line": "Need one commit from a mixed set of changes?",
+          "headline": "STAGE ONLY THE LINES YOU NEED",
+          "visual": "Use a disposable Git repo; show the diff, select a subset of lines, and inspect the staged result."
+        },
+        {
+          "line": "Choose which changed lines enter your commit.",
+          "headline": "STAGE ONLY THE LINES YOU NEED",
+          "visual": "Use a disposable Git repo; show the diff, select a subset of lines, and inspect the staged result."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Use a disposable Git repo; show the diff, select a subset of lines, and inspect the staged result.",
+      "caveat": "Avoid destructive demonstrations. The tool exposes Git operations; it does not guarantee conflict-free history.",
+      "cta": "Comment \"commit\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Stage only the lines you need with lazygit. Repository: github.com/jesseduffield/lazygit\n#DeveloperTools #GitHub #WebDevelopment",
+      "source": {
+        "url": "https://github.com/jesseduffield/lazygit/blob/bd4062a1e745b47d87ee8d0b24649529ed28b499/README.md",
+        "commit": "bd4062a1e745b47d87ee8d0b24649529ed28b499",
+        "checkedAt": "2026-11-08T22:27:24.637Z",
+        "license": "MIT",
+        "excerpt": "Features Stage hunks or individual lines Press 0 on a changed file to focus its diff in the main view. The selection covers a whole hunk to begin with, so &lt;space&gt; stages that hunk and moves on to the next one. When you want only part of a hunk, press a for line-by-line selection and v to select a range of lines. What you staged shows up in the pane below. Press &lt;tab&gt; to move between the two panes; &lt;space&gt; unstages in the lower one. Press c to commit without leaving the diff. Interactive Rebase Press i to start an interactive rebase. Then squash (s), fixup (f), drop (d), edit (e), move up (ctrl+k) or move down (ctrl+j) any of the TODO commits, before continuing the rebase by bringing up the rebase options menu with m and then selecting continue. You can also perform any of these actions as a once-off (e.g. pressing s on a commit to squash it) without explicitly starting a rebase. This demo also uses shift+down to select a range of commits to move and fixup. Cherry-pick Press shift+c on a commit to copy it and press shift+v to paste (cherry-pick) it. Bisect Press b in the commits view to mark a commit as good/bad in order to begin a git bisect. Nuke the working tree For when you really want to just get rid of anything that shows up when you run git status (and yes that includes dirty submodules) kidpix style, press shift+d to bring up the reset options menu and then select the 'nuke' option. Amend an old commit Pressing shift+a on any commit will amend that commit with the currently staged changes (running an interactive rebase in the background). Filter You can filter a view with /. Here we filter down our branches view and then hit enter to view its commits. Invoke a custom command Lazygit has a very flexible custom command system. In this example a custom command is defined which emulates the built-in branch checkout action. Worktrees You can create worktrees to have multiple branches going at once without the need for stashing or creating WIP commits when switching between them. Press w in the branches view to create a worktree from the selected branch and switch to it. Rebase magic (custom patches) You can build a custom patch from an old commit and then remove the patch from the commit, split out a new commit, apply the patch in reverse to the index, and more. In this example an old commit contains a change that belongs in a commit of i"
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    },
+    {
+      "id": "s1-20",
+      "number": 20,
+      "repo": "gethomepage/homepage",
+      "title": "Create a dashboard for your services",
+      "pillar": "Run useful tools yourself",
+      "format": "fit",
+      "plannedAt": "2026-11-15T18:00:00-07:00",
+      "angle": "Bring your self-hosted services into one dashboard. Develop one specific scenario, explain the useful capability, then give an evidence-backed fit assessment.",
+      "hooks": [
+        {
+          "line": "Bring your self-hosted services into one dashboard.",
+          "headline": "ONE DASHBOARD FOR YOUR SERVICES",
+          "visual": "Show sample service links and a documented widget; mask real URLs, keys, and personal information."
+        },
+        {
+          "line": "Too many service tabs to keep track of?",
+          "headline": "ONE DASHBOARD FOR YOUR SERVICES",
+          "visual": "Show sample service links and a documented widget; mask real URLs, keys, and personal information."
+        },
+        {
+          "line": "Build a home screen for your services.",
+          "headline": "ONE DASHBOARD FOR YOUR SERVICES",
+          "visual": "Show sample service links and a documented widget; mask real URLs, keys, and personal information."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show sample service links and a documented widget; mask real URLs, keys, and personal information.",
+      "caveat": "The README requires protection when reachable from untrusted networks; dashboard widgets can expose personal information.",
+      "cta": "Comment \"dashboard\" and I'll DM you the repo link and a quick-start guide.",
+      "caption": "Create a dashboard for your services with homepage. Repository: github.com/gethomepage/homepage\n#DeveloperTools #GitHub #SelfHosted",
+      "source": {
+        "url": "https://github.com/gethomepage/homepage/blob/f99220b2d9618710575f2d7be77465172dfdbf26/README.md",
+        "commit": "f99220b2d9618710575f2d7be77465172dfdbf26",
+        "checkedAt": "2026-11-08T22:29:16.724Z",
+        "license": "GPL-3.0",
+        "excerpt": "Security Notice 🔒 Please note that when using features such as widgets, Homepage can access personal information (for example from your home automation system). To keep your information private, if Homepage is reachable from any untrusted network, it: must sit behind a reverse proxy (and/or VPN) that enforces authentication, TLS, and strictly validates Host headers. An optional built-in OIDC login flow or simple password login is available (opt-in) offering a simple “authenticated or not” guard."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "",
+      "publishedUrl": ""
+    }
+  ]
+}

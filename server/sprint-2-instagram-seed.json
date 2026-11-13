@@ -1,0 +1,57 @@
+{
+  "id": "sprint-2-instagram",
+  "title": "Sprint 2 · Instagram",
+  "timezone": "America/Vancouver",
+  "audience": "Developers and tinkerers discovering open-source tools",
+  "revision": 0,
+  "episodes": [
+    {
+      "id": "s2-nx2apple",
+      "number": 1,
+      "repo": "LNPANDY/NX2Apple",
+      "title": "Bring a compatible Switch game to your iPhone",
+      "pillar": "Gaming and ports",
+      "format": "capability",
+      "plannedAt": "",
+      "angle": "Follow Hookshot with another native port story. Show how NX2Apple’s launcher builds a compatible Switch game you own for an iPhone or iPad, and how to check your title before trying it.",
+      "hooks": [
+        {
+          "line": "Want to play a Switch game you own on your iPhone?",
+          "headline": "YOUR SWITCH GAME ON IPHONE",
+          "visual": "Open on the documented iPhone game library, then show the launcher's iPhone / iPad build target."
+        },
+        {
+          "line": "Your Mac can build a compatible Switch game for your iPad.",
+          "headline": "SWITCH GAME TO IPAD",
+          "visual": "Show the documented game library and the launcher’s destination selector."
+        },
+        {
+          "line": "What does it take to run a Switch game on an iPhone?",
+          "headline": "CAN YOUR SWITCH GAME RUN ON IPHONE?",
+          "visual": "Show the documented phone library, then zoom in on the per-game compatibility list."
+        }
+      ],
+      "selectedHook": 0,
+      "proof": "Show the documented iPhone / iPad library and the launcher build target. Explain that the nxnative engine rewrites the game code and uses Metal to draw it. Use a verified example from the compatibility list and label the source of any footage.",
+      "caveat": "Use your own game dump and check title, update and device compatibility. The Mac install path needs Apple silicon and Xcode, with a paired iPhone or iPad. The pinned game list labels the Switch 2 Ocarina of Time example Mac only.",
+      "cta": "Follow for open-source tools and one practical way to use each.",
+      "caption": "NX2Apple can build compatible Switch games you own for iPhone and iPad. Check the repo’s game list and device requirements before you start.\n\n#NX2Apple #NintendoSwitch #OpenSource #GameDev",
+      "source": {
+        "url": "https://github.com/LNPANDY/NX2Apple/blob/e43c6d635d9a0b7335a045452ce861a250622bcc/README.md",
+        "commit": "e43c6d635d9a0b7335a045452ce861a250622bcc",
+        "checkedAt": "2026-11-10T02:08:02.243Z",
+        "license": "MIT",
+        "excerpt": "The README describes a launcher that builds native versions from game dumps, with nxnative handling code rewriting and Metal graphics. The iPhone and iPad target requires a recent device on iOS or iPadOS 26 or later. The Mac install flow signs with Xcode and requires a paired device."
+      },
+      "review": {
+        "claims": false,
+        "opening": false,
+        "visuals": false,
+        "audio": false,
+        "captions": false
+      },
+      "notes": "Follow prompt experiment. Compare the 24-hour follows per 1,000 accounts reached with other Reels measured at the same age. Check GAMES.md at the pinned commit before choosing a title to show.",
+      "publishedUrl": ""
+    }
+  ]
+}

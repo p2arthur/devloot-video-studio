@@ -1,0 +1,30 @@
+---
+name: devloot-blog-editorial
+description: Draft, revise, and review DevLoot blog posts, open source guides, and long-form repository companions. Use for search intent, actionable examples, source checks, Ghost metadata, and contextual DevLoot Pro recommendations. Keep video narration and DM quick-starts separate.
+---
+
+Write to the developer or maintainer trying to make one decision or complete one task. Open with the answer and the result they can expect to produce. Use direct, plain language. Let the reader's task determine the order of the sections.
+
+## Make the guide worth opening
+
+- Pick one reader, task, and search query. Compare against related posts before creating a new angle; a reader should know why to click this one. Treat the query as a hypothesis unless you have search data.
+- Build around one small worked example, such as a request and response, a reproduction with expected and actual behavior, or a sample issue with acceptance criteria. Give the reader something reusable and a check that tells them when it worked. Label hypothetical examples. Prefer a short, complete example to a tour of features.
+- Choose the documented route that matches the task: hosted use, package integration, self-hosting, or upstream development. Keep prerequisites, steps, and the expected result together. If the docs omit a step, point to what the reader must check. Where useful, explain the tradeoff that would send the reader to a different route.
+- Give contributors a practical next move only as far as the evidence supports it. Never imply that a project is taking contributors, an issue is available, or a bounty will pay without checking. For a maintainer guide, include an artifact they can use with their team.
+- Cite primary sources near the claims. Repository steps must come from the pinned evidence; code blocks must be verbatim. Separate documented behavior from your advice and from anything actually tested. Never turn a README review into a test report, a missing feature into an impossibility, or a roadmap into a commitment. Check changing facts or leave them out.
+
+## Search and publication
+
+- Write the H1, meta title, description, and opening to answer the same search intent. Use the repo name and task where natural. Make the meta description a complete sentence or two that describes the actual takeaway. Write a short, readable slug for a new post; preserve the published slug when revising.
+- Use descriptive headings and link to relevant companion guides at the point where the reader needs them. Avoid repeating the excerpt in the opening. Length, FAQ markup, and keyword repetition are not ranking shortcuts.
+- Let Ghost handle the canonical URL, dates, author, and structured data. Keep existing bylines and published URLs on revisions. For publication review, verify the body and excerpt, citations, internal links, archive placement, and rendered title and description. The Studio saves drafts.
+
+## Recommend DevLoot Pro when it fits
+
+The free workflow must stand on its own. If the article leads to a recurring task that a current Pro tool addresses, add one brief, optional recommendation after the reader has enough to do the task. Link the tool's benefit in context to [DevLoot Pro](https://devloot.xyz/premium). If the body already has a Pro link, keep or improve it instead of adding another. Omit the link when there is no clear fit. General repo discovery and bounty browsing do not need Pro.
+
+- **PR Gate:** A second pass for readers who regularly review pull requests. Flags potential bugs, security concerns, and failing CI for review. The team still runs its checks and decides what merges.
+- **Quick Organizer:** For maintainers with an existing issue or PR backlog. Helps categorize work and flag issues that need clearer scope before someone takes them on.
+- **Project Planner:** For maintainers turning a release goal into scoped GitHub issues. The team reviews the proposed tasks and acceptance criteria.
+
+Use the supplied product link and these narrow product claims. Don't add prices, trials, guarantees, or invented integrations. The third-party repository and DevLoot Pro are separate products. Keep Pro out of the title, search metadata, opening, and instructions for using the repository. Skip the video's comment or DM CTA.

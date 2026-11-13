@@ -1,0 +1,51 @@
+import { mkdtemp, rm, readFile, unlink } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { afterEach, expect, it, vi } from 'vitest';
+const mocks=vi.hoisted(()=>({research:vi.fn(),completion:vi.fn(),config:{artifacts:''}}));
+vi.mock('../../server/config',()=>mocks.config);
+vi.mock('../../server/blog-research',()=>({researchBlog:mocks.research}));
+vi.mock('../../server/script-model',()=>({scriptCompletion:mocks.completion,completionText:(d:any)=>d.text}));
+import { checkQuickGuide, ensureQuickGuide, generateQuickGuide } from '../../server/quick-guide';
+import type { Project } from '../../shared/types';
+import type { QuickGuide } from '../../shared/quick-guide';
+const research={collectedAt:'2026-11-09T00:00:00Z',warnings:[],sources:[{id:'S1',title:'README',url:'https://github.com/example/repo/blob/abc/README.md',text:'Create and export diagrams. npm install example',retrievedAt:'2026-11-09T00:00:00Z',commit:'abc'}]};
+const part=(text:string)=>({text,sourceIds:['S1']});
+const guide:QuickGuide={title:'A first architecture sketch',usefulFor:part('Use this repository to prepare a small architecture diagram for a team discussion. Pick one request path rather than trying to draw every service in the system.'),steps:[part('Open the documented editor and start a fresh diagram for your example. Choose a request path that you already understand so the drawing stays focused.'),part('Add the components involved in that request and connect them in order. Label each connection with the operation it represents for the people reviewing your sketch.'),part('Export the diagram using the documented export option and share it for discussion. Ask a teammate whether the labels describe the intended request flow clearly.')],caveat:part('Check the repository documentation before choosing an integration route. A drawing can help a discussion, but it does not validate the architecture or its implementation.')};
+const project=()=>({id:'test',repository:{name:'repo',url:'https://github.com/example/repo',commit:'abc'},settings:{provider:'ollama',model:'test'},scenes:[{narration:`Comment "arrow" and I'll DM you the repo link and a quick-start guide.`}]} as unknown as Project);
+afterEach(async()=>{if(mocks.config.artifacts)await rm(mocks.config.artifacts,{recursive:true,force:true});vi.resetAllMocks();});
+it('saves a useful guide and complete DM reply, reuses it, and repairs missing files',async()=>{
+ mocks.config.artifacts=await mkdtemp(path.join(os.tmpdir(),'devloot-guide-test-'));
+ mocks.research.mockResolvedValue(research);mocks.completion.mockResolvedValue({text:JSON.stringify(guide)});
+ const p=await ensureQuickGuide(project(),vi.fn());const artifact=p.quickGuides![0];
+ expect(artifact.keyword).toBe('arrow');
+ const reply=await readFile(path.join(mocks.config.artifacts,artifact.reply),'utf8');
+ expect(reply).toContain(p.repository.url);expect(reply).toContain(guide.steps[2].text);
+ const manifest=JSON.parse(await readFile(path.join(mocks.config.artifacts,artifact.manifest),'utf8'));
+ expect(manifest.reviewRequired).toBe(true);expect(manifest.delivery).toEqual({sent:false,automationConfigured:false});
+ expect((await generateQuickGuide(p,vi.fn())).id).toBe(artifact.id);expect(mocks.completion).toHaveBeenCalledTimes(2);
+ await unlink(path.join(mocks.config.artifacts,artifact.reply));
+ expect((await generateQuickGuide(p,vi.fn())).id).not.toBe(artifact.id);expect(mocks.completion).toHaveBeenCalledTimes(4);
+ p.scenes[0].narration+=' An updated use case.';
+ expect((await generateQuickGuide(p,vi.fn())).id).not.toBe(artifact.id);expect(mocks.completion).toHaveBeenCalledTimes(6);
+});
+it('rejects uncited commands, invented sources, unresearched links, and testing claims',()=>{
+ const bad=structuredClone(guide);
+ bad.steps[0]=part('We tested `npm install made-up-package` before using [these docs](https://unresearched.example).');
+ bad.caveat.sourceIds=['missing'];
+ const errors=checkQuickGuide(bad,research).join(' ');
+ expect(errors).toContain('Code must occur');expect(errors).toContain('Unknown source');expect(errors).toContain('Unresearched link');expect(errors).toContain('hands-on testing');
+ const valid=structuredClone(guide);valid.steps[0].text+=' Use `npm install example` as documented.';
+ expect(checkQuickGuide(valid,research)).toEqual([]);
+});
+it('retries validation once and fails without returning a deliverable',async()=>{
+ mocks.config.artifacts=await mkdtemp(path.join(os.tmpdir(),'devloot-guide-test-'));
+ mocks.research.mockResolvedValue(research);mocks.completion.mockResolvedValue({text:JSON.stringify({...guide,caveat:{...guide.caveat,sourceIds:['missing']}})});
+ await expect(generateQuickGuide(project(),vi.fn())).rejects.toThrow('Unknown source');
+ expect(mocks.completion).toHaveBeenCalledTimes(3);
+});
+it('fails before model generation if research is unavailable',async()=>{
+ mocks.research.mockRejectedValue(new Error('Sources unavailable'));
+ await expect(generateQuickGuide(project(),vi.fn())).rejects.toThrow('Sources unavailable');
+ expect(mocks.completion).not.toHaveBeenCalled();
+});
