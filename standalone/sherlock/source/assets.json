@@ -1,0 +1,29 @@
+{
+  "checked": "2026-11-10",
+  "reference": {
+    "url": "https://www.instagram.com/reel/De60ZzgEgru/",
+    "usage": "Visual grammar only; no media reused"
+  },
+  "repository": {
+    "url": "https://github.com/sherlock-project/sherlock",
+    "commit": "c588d7c8b476df9f9c84912a05d1430fb8cdcdae"
+  },
+  "graphics": {
+    "origin": "Original React, CSS, SVG; example profiles, no observed search results"
+  },
+  "voice": {
+    "origin": "Local VoiceStudio Kokoro",
+    "voice": "am_puck",
+    "speed": 1.04
+  },
+  "music": {
+    "origin": "Original NumPy synthesis",
+    "file": "sound.py",
+    "seed": 420
+  },
+  "fonts": [
+    "IBM Plex Sans / SIL OFL 1.1",
+    "IBM Plex Mono / SIL OFL 1.1",
+    "Georgia / system font rendered into video"
+  ]
+}

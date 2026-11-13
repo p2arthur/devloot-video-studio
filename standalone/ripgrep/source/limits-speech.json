@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "One catch: hidden and ignored files are skipped by default. If the setting lives there, change the search options before assuming it's missing.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

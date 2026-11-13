@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Say you're tracing a timeout. Search for that word, then use the filenames and line numbers to open the relevant code.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

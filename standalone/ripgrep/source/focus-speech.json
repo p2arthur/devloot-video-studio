@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "If the results are too broad, narrow the search to Python files. Or match an exact phrase without treating punctuation as a pattern.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

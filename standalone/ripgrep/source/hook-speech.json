@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Where does that setting live? Ripgrep searches your project from the terminal and shows matching lines.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

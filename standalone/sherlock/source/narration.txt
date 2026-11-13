@@ -1,0 +1,11 @@
+Ever wonder where your old username still shows up? Sherlock searches for matching accounts across hundreds of social networks.
+
+Give it a username. It checks the supported sites, then returns links you can open and review.
+
+Start with your own handle. You might find an old forum profile, or an account you forgot you made.
+
+Search several usernames together, narrow the check to specific sites, and export results as a spreadsheet.
+
+But a matching username doesn't prove it's the same person. Treat each result as a lead, and verify it.
+
+Sherlock is open source, written in Python. Save it for your next digital footprint check, and follow DevLoot for more.

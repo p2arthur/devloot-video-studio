@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "But a matching username doesn't prove it's the same person. Treat each result as a lead, and verify it.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

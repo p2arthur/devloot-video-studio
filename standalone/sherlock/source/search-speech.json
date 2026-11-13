@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Give it a username. It checks the supported sites, then returns links you can open and review.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

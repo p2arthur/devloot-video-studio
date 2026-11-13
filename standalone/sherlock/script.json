@@ -1,0 +1,8 @@
+[
+  {"id":"hook","label":"THE DIGITAL FOOTPRINT","text":"Ever wonder where your old username still shows up? Sherlock searches for matching accounts across hundreds of social networks."},
+  {"id":"search","label":"ONE USERNAME","text":"Give it a username. It checks the supported sites, then returns links you can open and review."},
+  {"id":"discover","label":"FOLLOW YOUR OWN TRAIL","text":"Start with your own handle. You might find an old forum profile, or an account you forgot you made."},
+  {"id":"export","label":"MAKE IT USEFUL","text":"Search several usernames together, narrow the check to specific sites, and export results as a spreadsheet."},
+  {"id":"verify","label":"CHECK THE CONTEXT","text":"But a matching username doesn't prove it's the same person. Treat each result as a lead, and verify it."},
+  {"id":"close","label":"OPEN SOURCE FIND","text":"Sherlock is open source, written in Python. Save it for your next digital footprint check, and follow DevLoot for more."}
+]

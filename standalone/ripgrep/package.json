@@ -1,0 +1,22 @@
+{
+  "name": "devloot-ripgrep-reel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json",
+    "stills": "node render.mjs stills",
+    "preview": "node render.mjs preview",
+    "render": "node render.mjs final"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.542",
+    "@remotion/bundler": "4.0.542",
+    "@remotion/renderer": "4.0.542",
+    "playwright": "1.65.0",
+    "typescript": "5.9.3",
+    "@types/react": "19.3.0"
+  }
+}

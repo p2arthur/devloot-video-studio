@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Ever wonder where your old username still shows up? Sherlock searches for matching accounts across hundreds of social networks.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

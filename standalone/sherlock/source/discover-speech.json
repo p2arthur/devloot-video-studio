@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Start with your own handle. You might find an old forum profile, or an account you forgot you made.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

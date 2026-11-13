@@ -1,0 +1,1382 @@
+{
+  "duration": 40.05829166666667,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "label": "THE DIGITAL FOOTPRINT",
+      "text": "Ever wonder where your old username still shows up? Sherlock searches for matching accounts across hundreds of social networks.",
+      "start": 0.25,
+      "end": 7.086333333333333,
+      "words": [
+        {
+          "text": "Ever",
+          "start": 0.3703,
+          "end": 0.5307,
+          "confidence": 0.9994927495718002
+        },
+        {
+          "text": "wonder",
+          "start": 0.6109,
+          "end": 0.8915,
+          "confidence": 0.9998707969983419
+        },
+        {
+          "text": "where",
+          "start": 0.9717,
+          "end": 1.1121,
+          "confidence": 0.9874366283416748
+        },
+        {
+          "text": "your",
+          "start": 1.1522,
+          "end": 1.2724,
+          "confidence": 0.9978639781475067
+        },
+        {
+          "text": "old",
+          "start": 1.3526,
+          "end": 1.4729,
+          "confidence": 0.9253223538398743
+        },
+        {
+          "text": "username",
+          "start": 1.5932,
+          "end": 2.0343,
+          "confidence": 0.9745549261569977
+        },
+        {
+          "text": "still",
+          "start": 2.1345,
+          "end": 2.355,
+          "confidence": 0.9999243497848511
+        },
+        {
+          "text": "shows",
+          "start": 2.4152,
+          "end": 2.6758,
+          "confidence": 0.9940741539001465
+        },
+        {
+          "text": "up?",
+          "start": 2.8161,
+          "end": 2.8763,
+          "confidence": 0.9762988388538361
+        },
+        {
+          "text": "Sherlock",
+          "start": 3.2372,
+          "end": 3.6582,
+          "confidence": 0.9677119255065918
+        },
+        {
+          "text": "searches",
+          "start": 3.7584,
+          "end": 4.0992,
+          "confidence": 0.9955638125538826
+        },
+        {
+          "text": "for",
+          "start": 4.1794,
+          "end": 4.2797,
+          "confidence": 0.9771919051806132
+        },
+        {
+          "text": "matching",
+          "start": 4.3598,
+          "end": 4.6806,
+          "confidence": 0.9530041292309761
+        },
+        {
+          "text": "accounts",
+          "start": 4.7408,
+          "end": 5.0615,
+          "confidence": 0.9941677525639534
+        },
+        {
+          "text": "across",
+          "start": 5.1417,
+          "end": 5.4224,
+          "confidence": 0.9916782081127167
+        },
+        {
+          "text": "hundreds",
+          "start": 5.5226,
+          "end": 5.8835,
+          "confidence": 0.973577618598938
+        },
+        {
+          "text": "of",
+          "start": 5.9236,
+          "end": 5.9637,
+          "confidence": 0.9998253881931305
+        },
+        {
+          "text": "social",
+          "start": 6.0439,
+          "end": 6.3646,
+          "confidence": 0.9831297794977824
+        },
+        {
+          "text": "networks.",
+          "start": 6.4649,
+          "end": 6.9059,
+          "confidence": 0.9818735718727112
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "label": "ONE USERNAME",
+      "text": "Give it a username. It checks the supported sites, then returns links you can open and review.",
+      "start": 7.366333333333333,
+      "end": 12.613333333333333,
+      "words": [
+        {
+          "text": "Give",
+          "start": 7.4064,
+          "end": 7.5265,
+          "confidence": 0.9993975013494492
+        },
+        {
+          "text": "it",
+          "start": 7.5666,
+          "end": 7.6067,
+          "confidence": 0.9954859614372253
+        },
+        {
+          "text": "a",
+          "start": 7.6667,
+          "end": 7.6868,
+          "confidence": 0.9469132423400879
+        },
+        {
+          "text": "username.",
+          "start": 7.8269,
+          "end": 8.2876,
+          "confidence": 0.9102451950311661
+        },
+        {
+          "text": "It",
+          "start": 8.4878,
+          "end": 8.5279,
+          "confidence": 0.9992856979370117
+        },
+        {
+          "text": "checks",
+          "start": 8.608,
+          "end": 8.8483,
+          "confidence": 0.9933642446994781
+        },
+        {
+          "text": "the",
+          "start": 8.9284,
+          "end": 8.9885,
+          "confidence": 0.9983537793159485
+        },
+        {
+          "text": "supported",
+          "start": 9.0486,
+          "end": 9.4691,
+          "confidence": 0.994086292054918
+        },
+        {
+          "text": "sites,",
+          "start": 9.5693,
+          "end": 9.8697,
+          "confidence": 0.8804941356182099
+        },
+        {
+          "text": "then",
+          "start": 9.9898,
+          "end": 10.09,
+          "confidence": 0.9932404607534409
+        },
+        {
+          "text": "returns",
+          "start": 10.1701,
+          "end": 10.5506,
+          "confidence": 0.9760110207966396
+        },
+        {
+          "text": "links",
+          "start": 10.6307,
+          "end": 10.871,
+          "confidence": 0.4826899063773453
+        },
+        {
+          "text": "you",
+          "start": 10.9311,
+          "end": 11.0312,
+          "confidence": 0.9998082319895426
+        },
+        {
+          "text": "can",
+          "start": 11.0713,
+          "end": 11.1714,
+          "confidence": 0.9998484253883362
+        },
+        {
+          "text": "open",
+          "start": 11.3316,
+          "end": 11.5319,
+          "confidence": 0.9272304326295853
+        },
+        {
+          "text": "and",
+          "start": 11.632,
+          "end": 11.7121,
+          "confidence": 0.9942590594291687
+        },
+        {
+          "text": "review.",
+          "start": 11.7722,
+          "end": 12.2128,
+          "confidence": 0.8329037639235443
+        }
+      ]
+    },
+    {
+      "id": "discover",
+      "label": "FOLLOW YOUR OWN TRAIL",
+      "text": "Start with your own handle. You might find an old forum profile, or an account you forgot you made.",
+      "start": 12.893333333333333,
+      "end": 18.193916666666667,
+      "words": [
+        {
+          "text": "Start",
+          "start": 12.9937,
+          "end": 13.2146,
+          "confidence": 0.9998904705047608
+        },
+        {
+          "text": "with",
+          "start": 13.2748,
+          "end": 13.3752,
+          "confidence": 0.9999070763587952
+        },
+        {
+          "text": "your",
+          "start": 13.4154,
+          "end": 13.5158,
+          "confidence": 0.9999416470527649
+        },
+        {
+          "text": "own",
+          "start": 13.6161,
+          "end": 13.7165,
+          "confidence": 0.9961893955866495
+        },
+        {
+          "text": "handle.",
+          "start": 13.7968,
+          "end": 14.1583,
+          "confidence": 0.9955527285734812
+        },
+        {
+          "text": "You",
+          "start": 14.359,
+          "end": 14.4393,
+          "confidence": 0.9999880393346151
+        },
+        {
+          "text": "might",
+          "start": 14.4996,
+          "end": 14.6401,
+          "confidence": 0.9975386619567871
+        },
+        {
+          "text": "find",
+          "start": 14.7204,
+          "end": 14.9212,
+          "confidence": 0.9969556927680969
+        },
+        {
+          "text": "an",
+          "start": 14.9815,
+          "end": 15.0216,
+          "confidence": 0.9975395798683167
+        },
+        {
+          "text": "old",
+          "start": 15.122,
+          "end": 15.2425,
+          "confidence": 0.9968693057696024
+        },
+        {
+          "text": "forum",
+          "start": 15.3429,
+          "end": 15.6039,
+          "confidence": 0.7037485668435692
+        },
+        {
+          "text": "profile,",
+          "start": 15.6842,
+          "end": 16.1661,
+          "confidence": 0.9768339480672564
+        },
+        {
+          "text": "or",
+          "start": 16.3267,
+          "end": 16.3869,
+          "confidence": 0.9948358535766602
+        },
+        {
+          "text": "an",
+          "start": 16.4472,
+          "end": 16.4873,
+          "confidence": 0.9941476881504059
+        },
+        {
+          "text": "account",
+          "start": 16.5476,
+          "end": 16.8487,
+          "confidence": 0.9995054091726031
+        },
+        {
+          "text": "you",
+          "start": 16.8889,
+          "end": 16.9692,
+          "confidence": 0.9759797056516012
+        },
+        {
+          "text": "forgot",
+          "start": 17.0294,
+          "end": 17.3306,
+          "confidence": 0.9444736738999685
+        },
+        {
+          "text": "you",
+          "start": 17.3908,
+          "end": 17.4711,
+          "confidence": 0.9998851815859476
+        },
+        {
+          "text": "made.",
+          "start": 17.5515,
+          "end": 17.8326,
+          "confidence": 0.8490755185484886
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "label": "MAKE IT USEFUL",
+      "text": "Search several usernames together, narrow the check to specific sites, and export results as a spreadsheet.",
+      "start": 18.473916666666668,
+      "end": 24.601958333333332,
+      "words": [
+        {
+          "text": "Search",
+          "start": 18.574,
+          "end": 18.8144,
+          "confidence": 0.9996493260065714
+        },
+        {
+          "text": "several",
+          "start": 18.9145,
+          "end": 19.1949,
+          "confidence": 0.9737053513526917
+        },
+        {
+          "text": "usernames",
+          "start": 19.315,
+          "end": 19.7756,
+          "confidence": 0.9077654878298441
+        },
+        {
+          "text": "together,",
+          "start": 19.8357,
+          "end": 20.2162,
+          "confidence": 0.9994379132986069
+        },
+        {
+          "text": "narrow",
+          "start": 20.4766,
+          "end": 20.7569,
+          "confidence": 0.9986260135968527
+        },
+        {
+          "text": "the",
+          "start": 20.817,
+          "end": 20.8971,
+          "confidence": 0.9989355802536011
+        },
+        {
+          "text": "check",
+          "start": 20.9372,
+          "end": 21.1574,
+          "confidence": 0.9997783660888672
+        },
+        {
+          "text": "to",
+          "start": 21.2376,
+          "end": 21.2976,
+          "confidence": 0.9998157918453217
+        },
+        {
+          "text": "specific",
+          "start": 21.3777,
+          "end": 21.7783,
+          "confidence": 0.9603786990046501
+        },
+        {
+          "text": "sites,",
+          "start": 21.8784,
+          "end": 22.1788,
+          "confidence": 0.9037461638450622
+        },
+        {
+          "text": "and",
+          "start": 22.2789,
+          "end": 22.359,
+          "confidence": 0.9993853569030762
+        },
+        {
+          "text": "export",
+          "start": 22.4792,
+          "end": 22.8597,
+          "confidence": 0.9642878174781799
+        },
+        {
+          "text": "results",
+          "start": 22.9598,
+          "end": 23.3403,
+          "confidence": 0.9935526336942401
+        },
+        {
+          "text": "as",
+          "start": 23.4805,
+          "end": 23.5206,
+          "confidence": 0.999858945608139
+        },
+        {
+          "text": "a",
+          "start": 23.6007,
+          "end": 23.6207,
+          "confidence": 0.9971171617507935
+        },
+        {
+          "text": "spreadsheet.",
+          "start": 23.6607,
+          "end": 24.1614,
+          "confidence": 0.9897469878196716
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "label": "CHECK THE CONTEXT",
+      "text": "But a matching username doesn't prove it's the same person. Treat each result as a lead, and verify it.",
+      "start": 24.881958333333333,
+      "end": 30.901833333333332,
+      "words": [
+        {
+          "text": "But",
+          "start": 24.902,
+          "end": 25.0024,
+          "confidence": 0.9942434032758077
+        },
+        {
+          "text": "a",
+          "start": 25.0626,
+          "end": 25.0826,
+          "confidence": 0.9988712668418884
+        },
+        {
+          "text": "matching",
+          "start": 25.1428,
+          "end": 25.504,
+          "confidence": 0.9966789409518242
+        },
+        {
+          "text": "username",
+          "start": 25.6244,
+          "end": 26.0257,
+          "confidence": 0.9659658595919609
+        },
+        {
+          "text": "doesn't",
+          "start": 26.1261,
+          "end": 26.3869,
+          "confidence": 0.992523193359375
+        },
+        {
+          "text": "prove",
+          "start": 26.4471,
+          "end": 26.6879,
+          "confidence": 0.9954122185707093
+        },
+        {
+          "text": "it's",
+          "start": 26.7481,
+          "end": 26.8485,
+          "confidence": 0.7898785211145878
+        },
+        {
+          "text": "the",
+          "start": 26.9287,
+          "end": 27.009,
+          "confidence": 0.9999765157699585
+        },
+        {
+          "text": "same",
+          "start": 27.0491,
+          "end": 27.2698,
+          "confidence": 0.9645452946424484
+        },
+        {
+          "text": "person.",
+          "start": 27.3702,
+          "end": 27.7113,
+          "confidence": 0.9993501404921213
+        },
+        {
+          "text": "Treat",
+          "start": 28.1528,
+          "end": 28.3534,
+          "confidence": 0.9750181674957276
+        },
+        {
+          "text": "each",
+          "start": 28.4738,
+          "end": 28.6143,
+          "confidence": 0.9999924004077911
+        },
+        {
+          "text": "result",
+          "start": 28.7347,
+          "end": 29.0758,
+          "confidence": 0.983867883682251
+        },
+        {
+          "text": "as",
+          "start": 29.1962,
+          "end": 29.2363,
+          "confidence": 0.9999908804893494
+        },
+        {
+          "text": "a",
+          "start": 29.3367,
+          "end": 29.3567,
+          "confidence": 0.9985533356666565
+        },
+        {
+          "text": "lead,",
+          "start": 29.437,
+          "end": 29.6979,
+          "confidence": 0.9983223378658295
+        },
+        {
+          "text": "and",
+          "start": 29.8383,
+          "end": 29.9186,
+          "confidence": 0.8959566156069437
+        },
+        {
+          "text": "verify",
+          "start": 29.9587,
+          "end": 30.36,
+          "confidence": 0.9994707604249319
+        },
+        {
+          "text": "it.",
+          "start": 30.4604,
+          "end": 30.5406,
+          "confidence": 0.6700714826583862
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "label": "OPEN SOURCE FIND",
+      "text": "Sherlock is open source, written in Python. Save it for your next digital footprint check, and follow DevLoot for more.",
+      "start": 31.181833333333334,
+      "end": 38.078291666666665,
+      "words": [
+        {
+          "text": "Sherlock",
+          "start": 31.3021,
+          "end": 31.7231,
+          "confidence": 0.9514151513576508
+        },
+        {
+          "text": "is",
+          "start": 31.8434,
+          "end": 31.9036,
+          "confidence": 0.9873631000518799
+        },
+        {
+          "text": "open",
+          "start": 32.0639,
+          "end": 32.2444,
+          "confidence": 0.9981604367494583
+        },
+        {
+          "text": "source,",
+          "start": 32.3647,
+          "end": 32.7055,
+          "confidence": 0.9602595468362173
+        },
+        {
+          "text": "written",
+          "start": 32.8659,
+          "end": 33.1265,
+          "confidence": 0.9853907397815159
+        },
+        {
+          "text": "in",
+          "start": 33.2067,
+          "end": 33.2468,
+          "confidence": 0.9998205602169037
+        },
+        {
+          "text": "Python.",
+          "start": 33.347,
+          "end": 33.8282,
+          "confidence": 0.9714898765087128
+        },
+        {
+          "text": "Save",
+          "start": 34.2091,
+          "end": 34.4096,
+          "confidence": 0.9956868290901184
+        },
+        {
+          "text": "it",
+          "start": 34.4697,
+          "end": 34.5098,
+          "confidence": 0.999403715133667
+        },
+        {
+          "text": "for",
+          "start": 34.5499,
+          "end": 34.6301,
+          "confidence": 0.9997542301813761
+        },
+        {
+          "text": "your",
+          "start": 34.6702,
+          "end": 34.7905,
+          "confidence": 0.950329378247261
+        },
+        {
+          "text": "next",
+          "start": 34.8506,
+          "end": 35.031,
+          "confidence": 0.9878652691841125
+        },
+        {
+          "text": "digital",
+          "start": 35.1112,
+          "end": 35.432,
+          "confidence": 0.7375848080430712
+        },
+        {
+          "text": "footprint",
+          "start": 35.4921,
+          "end": 35.8731,
+          "confidence": 0.9985660976833768
+        },
+        {
+          "text": "check,",
+          "start": 35.9132,
+          "end": 36.1337,
+          "confidence": 0.9468329668045044
+        },
+        {
+          "text": "and",
+          "start": 36.2339,
+          "end": 36.3141,
+          "confidence": 0.9999266465504965
+        },
+        {
+          "text": "follow",
+          "start": 36.3743,
+          "end": 36.6349,
+          "confidence": 0.9774024685223898
+        },
+        {
+          "text": "DevLoot",
+          "start": 36.7351,
+          "end": 37.1561,
+          "confidence": 0.7077241211331317
+        },
+        {
+          "text": "for",
+          "start": 37.2163,
+          "end": 37.3165,
+          "confidence": 0.9992042382558187
+        },
+        {
+          "text": "more.",
+          "start": 37.3566,
+          "end": 37.5571,
+          "confidence": 0.8715642690658569
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Ever",
+      "start": 0.3703,
+      "end": 0.5307,
+      "confidence": 0.9994927495718002
+    },
+    {
+      "text": "wonder",
+      "start": 0.6109,
+      "end": 0.8915,
+      "confidence": 0.9998707969983419
+    },
+    {
+      "text": "where",
+      "start": 0.9717,
+      "end": 1.1121,
+      "confidence": 0.9874366283416748
+    },
+    {
+      "text": "your",
+      "start": 1.1522,
+      "end": 1.2724,
+      "confidence": 0.9978639781475067
+    },
+    {
+      "text": "old",
+      "start": 1.3526,
+      "end": 1.4729,
+      "confidence": 0.9253223538398743
+    },
+    {
+      "text": "username",
+      "start": 1.5932,
+      "end": 2.0343,
+      "confidence": 0.9745549261569977
+    },
+    {
+      "text": "still",
+      "start": 2.1345,
+      "end": 2.355,
+      "confidence": 0.9999243497848511
+    },
+    {
+      "text": "shows",
+      "start": 2.4152,
+      "end": 2.6758,
+      "confidence": 0.9940741539001465
+    },
+    {
+      "text": "up?",
+      "start": 2.8161,
+      "end": 2.8763,
+      "confidence": 0.9762988388538361
+    },
+    {
+      "text": "Sherlock",
+      "start": 3.2372,
+      "end": 3.6582,
+      "confidence": 0.9677119255065918
+    },
+    {
+      "text": "searches",
+      "start": 3.7584,
+      "end": 4.0992,
+      "confidence": 0.9955638125538826
+    },
+    {
+      "text": "for",
+      "start": 4.1794,
+      "end": 4.2797,
+      "confidence": 0.9771919051806132
+    },
+    {
+      "text": "matching",
+      "start": 4.3598,
+      "end": 4.6806,
+      "confidence": 0.9530041292309761
+    },
+    {
+      "text": "accounts",
+      "start": 4.7408,
+      "end": 5.0615,
+      "confidence": 0.9941677525639534
+    },
+    {
+      "text": "across",
+      "start": 5.1417,
+      "end": 5.4224,
+      "confidence": 0.9916782081127167
+    },
+    {
+      "text": "hundreds",
+      "start": 5.5226,
+      "end": 5.8835,
+      "confidence": 0.973577618598938
+    },
+    {
+      "text": "of",
+      "start": 5.9236,
+      "end": 5.9637,
+      "confidence": 0.9998253881931305
+    },
+    {
+      "text": "social",
+      "start": 6.0439,
+      "end": 6.3646,
+      "confidence": 0.9831297794977824
+    },
+    {
+      "text": "networks.",
+      "start": 6.4649,
+      "end": 6.9059,
+      "confidence": 0.9818735718727112
+    },
+    {
+      "text": "Give",
+      "start": 7.4064,
+      "end": 7.5265,
+      "confidence": 0.9993975013494492
+    },
+    {
+      "text": "it",
+      "start": 7.5666,
+      "end": 7.6067,
+      "confidence": 0.9954859614372253
+    },
+    {
+      "text": "a",
+      "start": 7.6667,
+      "end": 7.6868,
+      "confidence": 0.9469132423400879
+    },
+    {
+      "text": "username.",
+      "start": 7.8269,
+      "end": 8.2876,
+      "confidence": 0.9102451950311661
+    },
+    {
+      "text": "It",
+      "start": 8.4878,
+      "end": 8.5279,
+      "confidence": 0.9992856979370117
+    },
+    {
+      "text": "checks",
+      "start": 8.608,
+      "end": 8.8483,
+      "confidence": 0.9933642446994781
+    },
+    {
+      "text": "the",
+      "start": 8.9284,
+      "end": 8.9885,
+      "confidence": 0.9983537793159485
+    },
+    {
+      "text": "supported",
+      "start": 9.0486,
+      "end": 9.4691,
+      "confidence": 0.994086292054918
+    },
+    {
+      "text": "sites,",
+      "start": 9.5693,
+      "end": 9.8697,
+      "confidence": 0.8804941356182099
+    },
+    {
+      "text": "then",
+      "start": 9.9898,
+      "end": 10.09,
+      "confidence": 0.9932404607534409
+    },
+    {
+      "text": "returns",
+      "start": 10.1701,
+      "end": 10.5506,
+      "confidence": 0.9760110207966396
+    },
+    {
+      "text": "links",
+      "start": 10.6307,
+      "end": 10.871,
+      "confidence": 0.4826899063773453
+    },
+    {
+      "text": "you",
+      "start": 10.9311,
+      "end": 11.0312,
+      "confidence": 0.9998082319895426
+    },
+    {
+      "text": "can",
+      "start": 11.0713,
+      "end": 11.1714,
+      "confidence": 0.9998484253883362
+    },
+    {
+      "text": "open",
+      "start": 11.3316,
+      "end": 11.5319,
+      "confidence": 0.9272304326295853
+    },
+    {
+      "text": "and",
+      "start": 11.632,
+      "end": 11.7121,
+      "confidence": 0.9942590594291687
+    },
+    {
+      "text": "review.",
+      "start": 11.7722,
+      "end": 12.2128,
+      "confidence": 0.8329037639235443
+    },
+    {
+      "text": "Start",
+      "start": 12.9937,
+      "end": 13.2146,
+      "confidence": 0.9998904705047608
+    },
+    {
+      "text": "with",
+      "start": 13.2748,
+      "end": 13.3752,
+      "confidence": 0.9999070763587952
+    },
+    {
+      "text": "your",
+      "start": 13.4154,
+      "end": 13.5158,
+      "confidence": 0.9999416470527649
+    },
+    {
+      "text": "own",
+      "start": 13.6161,
+      "end": 13.7165,
+      "confidence": 0.9961893955866495
+    },
+    {
+      "text": "handle.",
+      "start": 13.7968,
+      "end": 14.1583,
+      "confidence": 0.9955527285734812
+    },
+    {
+      "text": "You",
+      "start": 14.359,
+      "end": 14.4393,
+      "confidence": 0.9999880393346151
+    },
+    {
+      "text": "might",
+      "start": 14.4996,
+      "end": 14.6401,
+      "confidence": 0.9975386619567871
+    },
+    {
+      "text": "find",
+      "start": 14.7204,
+      "end": 14.9212,
+      "confidence": 0.9969556927680969
+    },
+    {
+      "text": "an",
+      "start": 14.9815,
+      "end": 15.0216,
+      "confidence": 0.9975395798683167
+    },
+    {
+      "text": "old",
+      "start": 15.122,
+      "end": 15.2425,
+      "confidence": 0.9968693057696024
+    },
+    {
+      "text": "forum",
+      "start": 15.3429,
+      "end": 15.6039,
+      "confidence": 0.7037485668435692
+    },
+    {
+      "text": "profile,",
+      "start": 15.6842,
+      "end": 16.1661,
+      "confidence": 0.9768339480672564
+    },
+    {
+      "text": "or",
+      "start": 16.3267,
+      "end": 16.3869,
+      "confidence": 0.9948358535766602
+    },
+    {
+      "text": "an",
+      "start": 16.4472,
+      "end": 16.4873,
+      "confidence": 0.9941476881504059
+    },
+    {
+      "text": "account",
+      "start": 16.5476,
+      "end": 16.8487,
+      "confidence": 0.9995054091726031
+    },
+    {
+      "text": "you",
+      "start": 16.8889,
+      "end": 16.9692,
+      "confidence": 0.9759797056516012
+    },
+    {
+      "text": "forgot",
+      "start": 17.0294,
+      "end": 17.3306,
+      "confidence": 0.9444736738999685
+    },
+    {
+      "text": "you",
+      "start": 17.3908,
+      "end": 17.4711,
+      "confidence": 0.9998851815859476
+    },
+    {
+      "text": "made.",
+      "start": 17.5515,
+      "end": 17.8326,
+      "confidence": 0.8490755185484886
+    },
+    {
+      "text": "Search",
+      "start": 18.574,
+      "end": 18.8144,
+      "confidence": 0.9996493260065714
+    },
+    {
+      "text": "several",
+      "start": 18.9145,
+      "end": 19.1949,
+      "confidence": 0.9737053513526917
+    },
+    {
+      "text": "usernames",
+      "start": 19.315,
+      "end": 19.7756,
+      "confidence": 0.9077654878298441
+    },
+    {
+      "text": "together,",
+      "start": 19.8357,
+      "end": 20.2162,
+      "confidence": 0.9994379132986069
+    },
+    {
+      "text": "narrow",
+      "start": 20.4766,
+      "end": 20.7569,
+      "confidence": 0.9986260135968527
+    },
+    {
+      "text": "the",
+      "start": 20.817,
+      "end": 20.8971,
+      "confidence": 0.9989355802536011
+    },
+    {
+      "text": "check",
+      "start": 20.9372,
+      "end": 21.1574,
+      "confidence": 0.9997783660888672
+    },
+    {
+      "text": "to",
+      "start": 21.2376,
+      "end": 21.2976,
+      "confidence": 0.9998157918453217
+    },
+    {
+      "text": "specific",
+      "start": 21.3777,
+      "end": 21.7783,
+      "confidence": 0.9603786990046501
+    },
+    {
+      "text": "sites,",
+      "start": 21.8784,
+      "end": 22.1788,
+      "confidence": 0.9037461638450622
+    },
+    {
+      "text": "and",
+      "start": 22.2789,
+      "end": 22.359,
+      "confidence": 0.9993853569030762
+    },
+    {
+      "text": "export",
+      "start": 22.4792,
+      "end": 22.8597,
+      "confidence": 0.9642878174781799
+    },
+    {
+      "text": "results",
+      "start": 22.9598,
+      "end": 23.3403,
+      "confidence": 0.9935526336942401
+    },
+    {
+      "text": "as",
+      "start": 23.4805,
+      "end": 23.5206,
+      "confidence": 0.999858945608139
+    },
+    {
+      "text": "a",
+      "start": 23.6007,
+      "end": 23.6207,
+      "confidence": 0.9971171617507935
+    },
+    {
+      "text": "spreadsheet.",
+      "start": 23.6607,
+      "end": 24.1614,
+      "confidence": 0.9897469878196716
+    },
+    {
+      "text": "But",
+      "start": 24.902,
+      "end": 25.0024,
+      "confidence": 0.9942434032758077
+    },
+    {
+      "text": "a",
+      "start": 25.0626,
+      "end": 25.0826,
+      "confidence": 0.9988712668418884
+    },
+    {
+      "text": "matching",
+      "start": 25.1428,
+      "end": 25.504,
+      "confidence": 0.9966789409518242
+    },
+    {
+      "text": "username",
+      "start": 25.6244,
+      "end": 26.0257,
+      "confidence": 0.9659658595919609
+    },
+    {
+      "text": "doesn't",
+      "start": 26.1261,
+      "end": 26.3869,
+      "confidence": 0.992523193359375
+    },
+    {
+      "text": "prove",
+      "start": 26.4471,
+      "end": 26.6879,
+      "confidence": 0.9954122185707093
+    },
+    {
+      "text": "it's",
+      "start": 26.7481,
+      "end": 26.8485,
+      "confidence": 0.7898785211145878
+    },
+    {
+      "text": "the",
+      "start": 26.9287,
+      "end": 27.009,
+      "confidence": 0.9999765157699585
+    },
+    {
+      "text": "same",
+      "start": 27.0491,
+      "end": 27.2698,
+      "confidence": 0.9645452946424484
+    },
+    {
+      "text": "person.",
+      "start": 27.3702,
+      "end": 27.7113,
+      "confidence": 0.9993501404921213
+    },
+    {
+      "text": "Treat",
+      "start": 28.1528,
+      "end": 28.3534,
+      "confidence": 0.9750181674957276
+    },
+    {
+      "text": "each",
+      "start": 28.4738,
+      "end": 28.6143,
+      "confidence": 0.9999924004077911
+    },
+    {
+      "text": "result",
+      "start": 28.7347,
+      "end": 29.0758,
+      "confidence": 0.983867883682251
+    },
+    {
+      "text": "as",
+      "start": 29.1962,
+      "end": 29.2363,
+      "confidence": 0.9999908804893494
+    },
+    {
+      "text": "a",
+      "start": 29.3367,
+      "end": 29.3567,
+      "confidence": 0.9985533356666565
+    },
+    {
+      "text": "lead,",
+      "start": 29.437,
+      "end": 29.6979,
+      "confidence": 0.9983223378658295
+    },
+    {
+      "text": "and",
+      "start": 29.8383,
+      "end": 29.9186,
+      "confidence": 0.8959566156069437
+    },
+    {
+      "text": "verify",
+      "start": 29.9587,
+      "end": 30.36,
+      "confidence": 0.9994707604249319
+    },
+    {
+      "text": "it.",
+      "start": 30.4604,
+      "end": 30.5406,
+      "confidence": 0.6700714826583862
+    },
+    {
+      "text": "Sherlock",
+      "start": 31.3021,
+      "end": 31.7231,
+      "confidence": 0.9514151513576508
+    },
+    {
+      "text": "is",
+      "start": 31.8434,
+      "end": 31.9036,
+      "confidence": 0.9873631000518799
+    },
+    {
+      "text": "open",
+      "start": 32.0639,
+      "end": 32.2444,
+      "confidence": 0.9981604367494583
+    },
+    {
+      "text": "source,",
+      "start": 32.3647,
+      "end": 32.7055,
+      "confidence": 0.9602595468362173
+    },
+    {
+      "text": "written",
+      "start": 32.8659,
+      "end": 33.1265,
+      "confidence": 0.9853907397815159
+    },
+    {
+      "text": "in",
+      "start": 33.2067,
+      "end": 33.2468,
+      "confidence": 0.9998205602169037
+    },
+    {
+      "text": "Python.",
+      "start": 33.347,
+      "end": 33.8282,
+      "confidence": 0.9714898765087128
+    },
+    {
+      "text": "Save",
+      "start": 34.2091,
+      "end": 34.4096,
+      "confidence": 0.9956868290901184
+    },
+    {
+      "text": "it",
+      "start": 34.4697,
+      "end": 34.5098,
+      "confidence": 0.999403715133667
+    },
+    {
+      "text": "for",
+      "start": 34.5499,
+      "end": 34.6301,
+      "confidence": 0.9997542301813761
+    },
+    {
+      "text": "your",
+      "start": 34.6702,
+      "end": 34.7905,
+      "confidence": 0.950329378247261
+    },
+    {
+      "text": "next",
+      "start": 34.8506,
+      "end": 35.031,
+      "confidence": 0.9878652691841125
+    },
+    {
+      "text": "digital",
+      "start": 35.1112,
+      "end": 35.432,
+      "confidence": 0.7375848080430712
+    },
+    {
+      "text": "footprint",
+      "start": 35.4921,
+      "end": 35.8731,
+      "confidence": 0.9985660976833768
+    },
+    {
+      "text": "check,",
+      "start": 35.9132,
+      "end": 36.1337,
+      "confidence": 0.9468329668045044
+    },
+    {
+      "text": "and",
+      "start": 36.2339,
+      "end": 36.3141,
+      "confidence": 0.9999266465504965
+    },
+    {
+      "text": "follow",
+      "start": 36.3743,
+      "end": 36.6349,
+      "confidence": 0.9774024685223898
+    },
+    {
+      "text": "DevLoot",
+      "start": 36.7351,
+      "end": 37.1561,
+      "confidence": 0.7077241211331317
+    },
+    {
+      "text": "for",
+      "start": 37.2163,
+      "end": 37.3165,
+      "confidence": 0.9992042382558187
+    },
+    {
+      "text": "more.",
+      "start": 37.3566,
+      "end": 37.5571,
+      "confidence": 0.8715642690658569
+    }
+  ]
+}

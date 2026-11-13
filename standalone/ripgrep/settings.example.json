@@ -1,0 +1,7 @@
+{
+  "voiceRuntime": "/absolute/path/to/data/voicestudio",
+  "voiceUrl": "http://127.0.0.1:3900",
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "speed": 1.04
+}

@@ -1,0 +1,1954 @@
+{
+  "duration": 38.099875,
+  "fps": 30,
+  "narrationHash": "f66194c3b4e036cc2fb9f8d284cc0560c6b2302fd32deffd622de1913772a406",
+  "voiceHash": "15633db60e5510b355ce0f002d4895cd5b1e2c3a4c519cd8466259b30834cf2d",
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0.25,
+      "end": 5.521958333333333,
+      "words": [
+        {
+          "text": "Where",
+          "start": 0.2901,
+          "end": 0.4104,
+          "confidence": 0.9775716543197632
+        },
+        {
+          "text": "does",
+          "start": 0.4304,
+          "end": 0.5306,
+          "confidence": 0.9777977466583252
+        },
+        {
+          "text": "that",
+          "start": 0.5707,
+          "end": 0.711,
+          "confidence": 0.9990985244512558
+        },
+        {
+          "text": "setting",
+          "start": 0.8113,
+          "end": 1.0919,
+          "confidence": 0.9787320154053825
+        },
+        {
+          "text": "live?",
+          "start": 1.1721,
+          "end": 1.4527,
+          "confidence": 0.9843470454216003
+        },
+        {
+          "text": "Ripgrep",
+          "start": 1.6131,
+          "end": 1.9739,
+          "confidence": 0.8555215978994966
+        },
+        {
+          "text": "searches",
+          "start": 2.0341,
+          "end": 2.3347,
+          "confidence": 0.963446356356144
+        },
+        {
+          "text": "your",
+          "start": 2.3748,
+          "end": 2.4751,
+          "confidence": 0.999854564666748
+        },
+        {
+          "text": "project",
+          "start": 2.5152,
+          "end": 2.896,
+          "confidence": 0.9998898846762521
+        },
+        {
+          "text": "from",
+          "start": 2.9562,
+          "end": 3.0564,
+          "confidence": 0.970390796661377
+        },
+        {
+          "text": "the",
+          "start": 3.0965,
+          "end": 3.1566,
+          "confidence": 0.9996538956960043
+        },
+        {
+          "text": "terminal",
+          "start": 3.2168,
+          "end": 3.6177,
+          "confidence": 0.9686428382992744
+        },
+        {
+          "text": "and",
+          "start": 3.758,
+          "end": 3.8382,
+          "confidence": 0.9999011754989624
+        },
+        {
+          "text": "shows",
+          "start": 3.8983,
+          "end": 4.199,
+          "confidence": 0.9904165029525757
+        },
+        {
+          "text": "matching",
+          "start": 4.2992,
+          "end": 4.6199,
+          "confidence": 0.9962484836578369
+        },
+        {
+          "text": "lines.",
+          "start": 4.7001,
+          "end": 5.081,
+          "confidence": 0.9306885123252868
+        }
+      ]
+    },
+    {
+      "id": "locate",
+      "start": 5.801958333333333,
+      "end": 12.463416666666667,
+      "words": [
+        {
+          "text": "Say",
+          "start": 5.8822,
+          "end": 6.0026,
+          "confidence": 0.9992363055547079
+        },
+        {
+          "text": "you're",
+          "start": 6.0628,
+          "end": 6.2233,
+          "confidence": 0.9643399119377136
+        },
+        {
+          "text": "tracing",
+          "start": 6.2434,
+          "end": 6.6045,
+          "confidence": 0.9771026032311576
+        },
+        {
+          "text": "a",
+          "start": 6.6647,
+          "end": 6.6848,
+          "confidence": 0.9890496730804443
+        },
+        {
+          "text": "timeout.",
+          "start": 6.7651,
+          "end": 7.1262,
+          "confidence": 0.9806756547519139
+        },
+        {
+          "text": "Search",
+          "start": 7.5075,
+          "end": 7.7081,
+          "confidence": 0.999956468741099
+        },
+        {
+          "text": "for",
+          "start": 7.7683,
+          "end": 7.8686,
+          "confidence": 0.9493619998296102
+        },
+        {
+          "text": "that",
+          "start": 7.9088,
+          "end": 8.0693,
+          "confidence": 0.9887116551399231
+        },
+        {
+          "text": "word,",
+          "start": 8.1495,
+          "end": 8.3702,
+          "confidence": 0.9981618374586105
+        },
+        {
+          "text": "then",
+          "start": 8.4906,
+          "end": 8.6311,
+          "confidence": 0.9779868423938751
+        },
+        {
+          "text": "use",
+          "start": 8.8117,
+          "end": 8.912,
+          "confidence": 0.9999802907307943
+        },
+        {
+          "text": "the",
+          "start": 8.9923,
+          "end": 9.0524,
+          "confidence": 0.9993955492973328
+        },
+        {
+          "text": "filenames",
+          "start": 9.1327,
+          "end": 9.7347,
+          "confidence": 0.9068678749932183
+        },
+        {
+          "text": "and",
+          "start": 9.8149,
+          "end": 9.8952,
+          "confidence": 0.9320115447044373
+        },
+        {
+          "text": "line",
+          "start": 9.9554,
+          "end": 10.1961,
+          "confidence": 0.9862692505121231
+        },
+        {
+          "text": "numbers",
+          "start": 10.2764,
+          "end": 10.6376,
+          "confidence": 0.962941689150674
+        },
+        {
+          "text": "to",
+          "start": 10.6978,
+          "end": 10.778,
+          "confidence": 0.9682501554489136
+        },
+        {
+          "text": "open",
+          "start": 10.8984,
+          "end": 11.0589,
+          "confidence": 0.9985332787036896
+        },
+        {
+          "text": "the",
+          "start": 11.1191,
+          "end": 11.1793,
+          "confidence": 0.9996509750684103
+        },
+        {
+          "text": "relevant",
+          "start": 11.2395,
+          "end": 11.5806,
+          "confidence": 0.9957169368863106
+        },
+        {
+          "text": "code.",
+          "start": 11.6408,
+          "end": 11.9418,
+          "confidence": 0.9520835280418396
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "start": 12.743416666666667,
+      "end": 20.441291666666668,
+      "words": [
+        {
+          "text": "If",
+          "start": 12.8236,
+          "end": 12.8637,
+          "confidence": 0.9999454021453857
+        },
+        {
+          "text": "the",
+          "start": 12.9238,
+          "end": 13.004,
+          "confidence": 0.9477969209353129
+        },
+        {
+          "text": "results",
+          "start": 13.0642,
+          "end": 13.405,
+          "confidence": 0.9741828186171395
+        },
+        {
+          "text": "are",
+          "start": 13.4651,
+          "end": 13.5453,
+          "confidence": 0.9846519033114115
+        },
+        {
+          "text": "too",
+          "start": 13.6054,
+          "end": 13.7457,
+          "confidence": 0.9442897836367289
+        },
+        {
+          "text": "broad,",
+          "start": 13.8259,
+          "end": 14.1667,
+          "confidence": 0.9988375782966614
+        },
+        {
+          "text": "narrow",
+          "start": 14.3872,
+          "end": 14.728,
+          "confidence": 0.9938388268152872
+        },
+        {
+          "text": "the",
+          "start": 14.8082,
+          "end": 14.8884,
+          "confidence": 0.947874903678894
+        },
+        {
+          "text": "search",
+          "start": 14.9485,
+          "end": 15.2091,
+          "confidence": 0.9902453124523163
+        },
+        {
+          "text": "to",
+          "start": 15.3094,
+          "end": 15.3695,
+          "confidence": 0.9999432563781738
+        },
+        {
+          "text": "Python",
+          "start": 15.4297,
+          "end": 15.8306,
+          "confidence": 0.9469500084718069
+        },
+        {
+          "text": "files.",
+          "start": 15.9308,
+          "end": 16.3317,
+          "confidence": 0.9670268177986145
+        },
+        {
+          "text": "Or",
+          "start": 16.7327,
+          "end": 16.8129,
+          "confidence": 0.9645065665245056
+        },
+        {
+          "text": "match",
+          "start": 16.8931,
+          "end": 17.1136,
+          "confidence": 0.9999613285064697
+        },
+        {
+          "text": "an",
+          "start": 17.1737,
+          "end": 17.2138,
+          "confidence": 0.9775757491588593
+        },
+        {
+          "text": "exact",
+          "start": 17.294,
+          "end": 17.6348,
+          "confidence": 0.9994622349739075
+        },
+        {
+          "text": "phrase",
+          "start": 17.7551,
+          "end": 18.1159,
+          "confidence": 0.9989775717258453
+        },
+        {
+          "text": "without",
+          "start": 18.1961,
+          "end": 18.4968,
+          "confidence": 0.9857135585376194
+        },
+        {
+          "text": "treating",
+          "start": 18.577,
+          "end": 18.8576,
+          "confidence": 0.9999175071716309
+        },
+        {
+          "text": "punctuation",
+          "start": 18.9578,
+          "end": 19.6194,
+          "confidence": 0.9829859083349054
+        },
+        {
+          "text": "as",
+          "start": 19.7196,
+          "end": 19.7798,
+          "confidence": 0.9999664425849915
+        },
+        {
+          "text": "a",
+          "start": 19.8399,
+          "end": 19.8599,
+          "confidence": 0.9984880685806274
+        },
+        {
+          "text": "pattern.",
+          "start": 19.9,
+          "end": 20.2408,
+          "confidence": 0.9769004838807243
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "start": 20.721291666666666,
+      "end": 28.919208333333334,
+      "words": [
+        {
+          "text": "One",
+          "start": 20.8816,
+          "end": 20.9819,
+          "confidence": 0.9999778668085734
+        },
+        {
+          "text": "catch:",
+          "start": 21.062,
+          "end": 21.3427,
+          "confidence": 0.9851079225540161
+        },
+        {
+          "text": "hidden",
+          "start": 21.4429,
+          "end": 21.7235,
+          "confidence": 0.9945744574069977
+        },
+        {
+          "text": "and",
+          "start": 21.8237,
+          "end": 21.8838,
+          "confidence": 0.9984521865844727
+        },
+        {
+          "text": "ignored",
+          "start": 21.944,
+          "end": 22.3849,
+          "confidence": 0.9830984047480992
+        },
+        {
+          "text": "files",
+          "start": 22.4651,
+          "end": 22.8459,
+          "confidence": 0.9997874140739441
+        },
+        {
+          "text": "are",
+          "start": 22.9462,
+          "end": 23.0263,
+          "confidence": 0.9680801033973694
+        },
+        {
+          "text": "skipped",
+          "start": 23.0865,
+          "end": 23.4072,
+          "confidence": 0.953828147479466
+        },
+        {
+          "text": "by",
+          "start": 23.4673,
+          "end": 23.5675,
+          "confidence": 0.9999871850013733
+        },
+        {
+          "text": "default.",
+          "start": 23.6677,
+          "end": 24.0887,
+          "confidence": 0.9929378799029759
+        },
+        {
+          "text": "If",
+          "start": 24.4695,
+          "end": 24.5096,
+          "confidence": 0.9999189972877502
+        },
+        {
+          "text": "the",
+          "start": 24.5697,
+          "end": 24.6499,
+          "confidence": 0.9355579217274984
+        },
+        {
+          "text": "setting",
+          "start": 24.69,
+          "end": 24.9706,
+          "confidence": 0.9998428395816258
+        },
+        {
+          "text": "lives",
+          "start": 25.0307,
+          "end": 25.2512,
+          "confidence": 0.9698877573013306
+        },
+        {
+          "text": "there,",
+          "start": 25.2913,
+          "end": 25.4917,
+          "confidence": 0.9998816967010498
+        },
+        {
+          "text": "change",
+          "start": 25.6721,
+          "end": 25.9728,
+          "confidence": 0.9991873602072397
+        },
+        {
+          "text": "the",
+          "start": 26.073,
+          "end": 26.1532,
+          "confidence": 0.999839206536611
+        },
+        {
+          "text": "search",
+          "start": 26.1933,
+          "end": 26.4338,
+          "confidence": 0.9996064205964407
+        },
+        {
+          "text": "options",
+          "start": 26.5941,
+          "end": 26.9549,
+          "confidence": 0.9965107526097979
+        },
+        {
+          "text": "before",
+          "start": 27.0351,
+          "end": 27.3558,
+          "confidence": 0.9633437395095825
+        },
+        {
+          "text": "assuming",
+          "start": 27.436,
+          "end": 27.8168,
+          "confidence": 0.9809263721108437
+        },
+        {
+          "text": "it's",
+          "start": 27.897,
+          "end": 28.0173,
+          "confidence": 0.6767398437677912
+        },
+        {
+          "text": "missing.",
+          "start": 28.0774,
+          "end": 28.4181,
+          "confidence": 0.9278635552951268
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "start": 29.199208333333335,
+      "end": 36.119875,
+      "words": [
+        {
+          "text": "Ripgrep",
+          "start": 29.2594,
+          "end": 29.6405,
+          "confidence": 0.8375278264284134
+        },
+        {
+          "text": "is",
+          "start": 29.7609,
+          "end": 29.8211,
+          "confidence": 0.9863799512386322
+        },
+        {
+          "text": "open",
+          "start": 29.9815,
+          "end": 30.1821,
+          "confidence": 0.9968353360891342
+        },
+        {
+          "text": "source",
+          "start": 30.3226,
+          "end": 30.6636,
+          "confidence": 0.9943763911724091
+        },
+        {
+          "text": "and",
+          "start": 30.804,
+          "end": 30.8842,
+          "confidence": 0.9957520564397176
+        },
+        {
+          "text": "written",
+          "start": 30.9645,
+          "end": 31.2253,
+          "confidence": 0.9748762505395072
+        },
+        {
+          "text": "in",
+          "start": 31.3055,
+          "end": 31.3456,
+          "confidence": 0.9986602365970612
+        },
+        {
+          "text": "Rust.",
+          "start": 31.4459,
+          "end": 31.7468,
+          "confidence": 0.9997698217630386
+        },
+        {
+          "text": "Save",
+          "start": 32.0878,
+          "end": 32.2884,
+          "confidence": 0.9999618232250214
+        },
+        {
+          "text": "it",
+          "start": 32.3486,
+          "end": 32.3887,
+          "confidence": 0.9995267391204834
+        },
+        {
+          "text": "for",
+          "start": 32.4289,
+          "end": 32.5091,
+          "confidence": 0.9998008211453756
+        },
+        {
+          "text": "the",
+          "start": 32.5492,
+          "end": 32.6295,
+          "confidence": 0.9103047450383505
+        },
+        {
+          "text": "next",
+          "start": 32.6696,
+          "end": 32.8702,
+          "confidence": 0.8929301500320435
+        },
+        {
+          "text": "unfamiliar",
+          "start": 33.0307,
+          "end": 33.5923,
+          "confidence": 0.9817407846450805
+        },
+        {
+          "text": "codebase,",
+          "start": 33.6926,
+          "end": 34.1941,
+          "confidence": 0.9724149033427238
+        },
+        {
+          "text": "and",
+          "start": 34.2744,
+          "end": 34.3546,
+          "confidence": 0.9999156395594279
+        },
+        {
+          "text": "follow",
+          "start": 34.4148,
+          "end": 34.6756,
+          "confidence": 0.9704534709453583
+        },
+        {
+          "text": "DevLoot",
+          "start": 34.7759,
+          "end": 35.1971,
+          "confidence": 0.7024553260000955
+        },
+        {
+          "text": "for",
+          "start": 35.2573,
+          "end": 35.3576,
+          "confidence": 0.9975077708562216
+        },
+        {
+          "text": "more.",
+          "start": 35.3977,
+          "end": 35.6385,
+          "confidence": 0.8589290529489517
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Where",
+      "start": 0.2901,
+      "end": 0.4104,
+      "confidence": 0.9775716543197632
+    },
+    {
+      "text": "does",
+      "start": 0.4304,
+      "end": 0.5306,
+      "confidence": 0.9777977466583252
+    },
+    {
+      "text": "that",
+      "start": 0.5707,
+      "end": 0.711,
+      "confidence": 0.9990985244512558
+    },
+    {
+      "text": "setting",
+      "start": 0.8113,
+      "end": 1.0919,
+      "confidence": 0.9787320154053825
+    },
+    {
+      "text": "live?",
+      "start": 1.1721,
+      "end": 1.4527,
+      "confidence": 0.9843470454216003
+    },
+    {
+      "text": "Ripgrep",
+      "start": 1.6131,
+      "end": 1.9739,
+      "confidence": 0.8555215978994966
+    },
+    {
+      "text": "searches",
+      "start": 2.0341,
+      "end": 2.3347,
+      "confidence": 0.963446356356144
+    },
+    {
+      "text": "your",
+      "start": 2.3748,
+      "end": 2.4751,
+      "confidence": 0.999854564666748
+    },
+    {
+      "text": "project",
+      "start": 2.5152,
+      "end": 2.896,
+      "confidence": 0.9998898846762521
+    },
+    {
+      "text": "from",
+      "start": 2.9562,
+      "end": 3.0564,
+      "confidence": 0.970390796661377
+    },
+    {
+      "text": "the",
+      "start": 3.0965,
+      "end": 3.1566,
+      "confidence": 0.9996538956960043
+    },
+    {
+      "text": "terminal",
+      "start": 3.2168,
+      "end": 3.6177,
+      "confidence": 0.9686428382992744
+    },
+    {
+      "text": "and",
+      "start": 3.758,
+      "end": 3.8382,
+      "confidence": 0.9999011754989624
+    },
+    {
+      "text": "shows",
+      "start": 3.8983,
+      "end": 4.199,
+      "confidence": 0.9904165029525757
+    },
+    {
+      "text": "matching",
+      "start": 4.2992,
+      "end": 4.6199,
+      "confidence": 0.9962484836578369
+    },
+    {
+      "text": "lines.",
+      "start": 4.7001,
+      "end": 5.081,
+      "confidence": 0.9306885123252868
+    },
+    {
+      "text": "Say",
+      "start": 5.8822,
+      "end": 6.0026,
+      "confidence": 0.9992363055547079
+    },
+    {
+      "text": "you're",
+      "start": 6.0628,
+      "end": 6.2233,
+      "confidence": 0.9643399119377136
+    },
+    {
+      "text": "tracing",
+      "start": 6.2434,
+      "end": 6.6045,
+      "confidence": 0.9771026032311576
+    },
+    {
+      "text": "a",
+      "start": 6.6647,
+      "end": 6.6848,
+      "confidence": 0.9890496730804443
+    },
+    {
+      "text": "timeout.",
+      "start": 6.7651,
+      "end": 7.1262,
+      "confidence": 0.9806756547519139
+    },
+    {
+      "text": "Search",
+      "start": 7.5075,
+      "end": 7.7081,
+      "confidence": 0.999956468741099
+    },
+    {
+      "text": "for",
+      "start": 7.7683,
+      "end": 7.8686,
+      "confidence": 0.9493619998296102
+    },
+    {
+      "text": "that",
+      "start": 7.9088,
+      "end": 8.0693,
+      "confidence": 0.9887116551399231
+    },
+    {
+      "text": "word,",
+      "start": 8.1495,
+      "end": 8.3702,
+      "confidence": 0.9981618374586105
+    },
+    {
+      "text": "then",
+      "start": 8.4906,
+      "end": 8.6311,
+      "confidence": 0.9779868423938751
+    },
+    {
+      "text": "use",
+      "start": 8.8117,
+      "end": 8.912,
+      "confidence": 0.9999802907307943
+    },
+    {
+      "text": "the",
+      "start": 8.9923,
+      "end": 9.0524,
+      "confidence": 0.9993955492973328
+    },
+    {
+      "text": "filenames",
+      "start": 9.1327,
+      "end": 9.7347,
+      "confidence": 0.9068678749932183
+    },
+    {
+      "text": "and",
+      "start": 9.8149,
+      "end": 9.8952,
+      "confidence": 0.9320115447044373
+    },
+    {
+      "text": "line",
+      "start": 9.9554,
+      "end": 10.1961,
+      "confidence": 0.9862692505121231
+    },
+    {
+      "text": "numbers",
+      "start": 10.2764,
+      "end": 10.6376,
+      "confidence": 0.962941689150674
+    },
+    {
+      "text": "to",
+      "start": 10.6978,
+      "end": 10.778,
+      "confidence": 0.9682501554489136
+    },
+    {
+      "text": "open",
+      "start": 10.8984,
+      "end": 11.0589,
+      "confidence": 0.9985332787036896
+    },
+    {
+      "text": "the",
+      "start": 11.1191,
+      "end": 11.1793,
+      "confidence": 0.9996509750684103
+    },
+    {
+      "text": "relevant",
+      "start": 11.2395,
+      "end": 11.5806,
+      "confidence": 0.9957169368863106
+    },
+    {
+      "text": "code.",
+      "start": 11.6408,
+      "end": 11.9418,
+      "confidence": 0.9520835280418396
+    },
+    {
+      "text": "If",
+      "start": 12.8236,
+      "end": 12.8637,
+      "confidence": 0.9999454021453857
+    },
+    {
+      "text": "the",
+      "start": 12.9238,
+      "end": 13.004,
+      "confidence": 0.9477969209353129
+    },
+    {
+      "text": "results",
+      "start": 13.0642,
+      "end": 13.405,
+      "confidence": 0.9741828186171395
+    },
+    {
+      "text": "are",
+      "start": 13.4651,
+      "end": 13.5453,
+      "confidence": 0.9846519033114115
+    },
+    {
+      "text": "too",
+      "start": 13.6054,
+      "end": 13.7457,
+      "confidence": 0.9442897836367289
+    },
+    {
+      "text": "broad,",
+      "start": 13.8259,
+      "end": 14.1667,
+      "confidence": 0.9988375782966614
+    },
+    {
+      "text": "narrow",
+      "start": 14.3872,
+      "end": 14.728,
+      "confidence": 0.9938388268152872
+    },
+    {
+      "text": "the",
+      "start": 14.8082,
+      "end": 14.8884,
+      "confidence": 0.947874903678894
+    },
+    {
+      "text": "search",
+      "start": 14.9485,
+      "end": 15.2091,
+      "confidence": 0.9902453124523163
+    },
+    {
+      "text": "to",
+      "start": 15.3094,
+      "end": 15.3695,
+      "confidence": 0.9999432563781738
+    },
+    {
+      "text": "Python",
+      "start": 15.4297,
+      "end": 15.8306,
+      "confidence": 0.9469500084718069
+    },
+    {
+      "text": "files.",
+      "start": 15.9308,
+      "end": 16.3317,
+      "confidence": 0.9670268177986145
+    },
+    {
+      "text": "Or",
+      "start": 16.7327,
+      "end": 16.8129,
+      "confidence": 0.9645065665245056
+    },
+    {
+      "text": "match",
+      "start": 16.8931,
+      "end": 17.1136,
+      "confidence": 0.9999613285064697
+    },
+    {
+      "text": "an",
+      "start": 17.1737,
+      "end": 17.2138,
+      "confidence": 0.9775757491588593
+    },
+    {
+      "text": "exact",
+      "start": 17.294,
+      "end": 17.6348,
+      "confidence": 0.9994622349739075
+    },
+    {
+      "text": "phrase",
+      "start": 17.7551,
+      "end": 18.1159,
+      "confidence": 0.9989775717258453
+    },
+    {
+      "text": "without",
+      "start": 18.1961,
+      "end": 18.4968,
+      "confidence": 0.9857135585376194
+    },
+    {
+      "text": "treating",
+      "start": 18.577,
+      "end": 18.8576,
+      "confidence": 0.9999175071716309
+    },
+    {
+      "text": "punctuation",
+      "start": 18.9578,
+      "end": 19.6194,
+      "confidence": 0.9829859083349054
+    },
+    {
+      "text": "as",
+      "start": 19.7196,
+      "end": 19.7798,
+      "confidence": 0.9999664425849915
+    },
+    {
+      "text": "a",
+      "start": 19.8399,
+      "end": 19.8599,
+      "confidence": 0.9984880685806274
+    },
+    {
+      "text": "pattern.",
+      "start": 19.9,
+      "end": 20.2408,
+      "confidence": 0.9769004838807243
+    },
+    {
+      "text": "One",
+      "start": 20.8816,
+      "end": 20.9819,
+      "confidence": 0.9999778668085734
+    },
+    {
+      "text": "catch:",
+      "start": 21.062,
+      "end": 21.3427,
+      "confidence": 0.9851079225540161
+    },
+    {
+      "text": "hidden",
+      "start": 21.4429,
+      "end": 21.7235,
+      "confidence": 0.9945744574069977
+    },
+    {
+      "text": "and",
+      "start": 21.8237,
+      "end": 21.8838,
+      "confidence": 0.9984521865844727
+    },
+    {
+      "text": "ignored",
+      "start": 21.944,
+      "end": 22.3849,
+      "confidence": 0.9830984047480992
+    },
+    {
+      "text": "files",
+      "start": 22.4651,
+      "end": 22.8459,
+      "confidence": 0.9997874140739441
+    },
+    {
+      "text": "are",
+      "start": 22.9462,
+      "end": 23.0263,
+      "confidence": 0.9680801033973694
+    },
+    {
+      "text": "skipped",
+      "start": 23.0865,
+      "end": 23.4072,
+      "confidence": 0.953828147479466
+    },
+    {
+      "text": "by",
+      "start": 23.4673,
+      "end": 23.5675,
+      "confidence": 0.9999871850013733
+    },
+    {
+      "text": "default.",
+      "start": 23.6677,
+      "end": 24.0887,
+      "confidence": 0.9929378799029759
+    },
+    {
+      "text": "If",
+      "start": 24.4695,
+      "end": 24.5096,
+      "confidence": 0.9999189972877502
+    },
+    {
+      "text": "the",
+      "start": 24.5697,
+      "end": 24.6499,
+      "confidence": 0.9355579217274984
+    },
+    {
+      "text": "setting",
+      "start": 24.69,
+      "end": 24.9706,
+      "confidence": 0.9998428395816258
+    },
+    {
+      "text": "lives",
+      "start": 25.0307,
+      "end": 25.2512,
+      "confidence": 0.9698877573013306
+    },
+    {
+      "text": "there,",
+      "start": 25.2913,
+      "end": 25.4917,
+      "confidence": 0.9998816967010498
+    },
+    {
+      "text": "change",
+      "start": 25.6721,
+      "end": 25.9728,
+      "confidence": 0.9991873602072397
+    },
+    {
+      "text": "the",
+      "start": 26.073,
+      "end": 26.1532,
+      "confidence": 0.999839206536611
+    },
+    {
+      "text": "search",
+      "start": 26.1933,
+      "end": 26.4338,
+      "confidence": 0.9996064205964407
+    },
+    {
+      "text": "options",
+      "start": 26.5941,
+      "end": 26.9549,
+      "confidence": 0.9965107526097979
+    },
+    {
+      "text": "before",
+      "start": 27.0351,
+      "end": 27.3558,
+      "confidence": 0.9633437395095825
+    },
+    {
+      "text": "assuming",
+      "start": 27.436,
+      "end": 27.8168,
+      "confidence": 0.9809263721108437
+    },
+    {
+      "text": "it's",
+      "start": 27.897,
+      "end": 28.0173,
+      "confidence": 0.6767398437677912
+    },
+    {
+      "text": "missing.",
+      "start": 28.0774,
+      "end": 28.4181,
+      "confidence": 0.9278635552951268
+    },
+    {
+      "text": "Ripgrep",
+      "start": 29.2594,
+      "end": 29.6405,
+      "confidence": 0.8375278264284134
+    },
+    {
+      "text": "is",
+      "start": 29.7609,
+      "end": 29.8211,
+      "confidence": 0.9863799512386322
+    },
+    {
+      "text": "open",
+      "start": 29.9815,
+      "end": 30.1821,
+      "confidence": 0.9968353360891342
+    },
+    {
+      "text": "source",
+      "start": 30.3226,
+      "end": 30.6636,
+      "confidence": 0.9943763911724091
+    },
+    {
+      "text": "and",
+      "start": 30.804,
+      "end": 30.8842,
+      "confidence": 0.9957520564397176
+    },
+    {
+      "text": "written",
+      "start": 30.9645,
+      "end": 31.2253,
+      "confidence": 0.9748762505395072
+    },
+    {
+      "text": "in",
+      "start": 31.3055,
+      "end": 31.3456,
+      "confidence": 0.9986602365970612
+    },
+    {
+      "text": "Rust.",
+      "start": 31.4459,
+      "end": 31.7468,
+      "confidence": 0.9997698217630386
+    },
+    {
+      "text": "Save",
+      "start": 32.0878,
+      "end": 32.2884,
+      "confidence": 0.9999618232250214
+    },
+    {
+      "text": "it",
+      "start": 32.3486,
+      "end": 32.3887,
+      "confidence": 0.9995267391204834
+    },
+    {
+      "text": "for",
+      "start": 32.4289,
+      "end": 32.5091,
+      "confidence": 0.9998008211453756
+    },
+    {
+      "text": "the",
+      "start": 32.5492,
+      "end": 32.6295,
+      "confidence": 0.9103047450383505
+    },
+    {
+      "text": "next",
+      "start": 32.6696,
+      "end": 32.8702,
+      "confidence": 0.8929301500320435
+    },
+    {
+      "text": "unfamiliar",
+      "start": 33.0307,
+      "end": 33.5923,
+      "confidence": 0.9817407846450805
+    },
+    {
+      "text": "codebase,",
+      "start": 33.6926,
+      "end": 34.1941,
+      "confidence": 0.9724149033427238
+    },
+    {
+      "text": "and",
+      "start": 34.2744,
+      "end": 34.3546,
+      "confidence": 0.9999156395594279
+    },
+    {
+      "text": "follow",
+      "start": 34.4148,
+      "end": 34.6756,
+      "confidence": 0.9704534709453583
+    },
+    {
+      "text": "DevLoot",
+      "start": 34.7759,
+      "end": 35.1971,
+      "confidence": 0.7024553260000955
+    },
+    {
+      "text": "for",
+      "start": 35.2573,
+      "end": 35.3576,
+      "confidence": 0.9975077708562216
+    },
+    {
+      "text": "more.",
+      "start": 35.3977,
+      "end": 35.6385,
+      "confidence": 0.8589290529489517
+    }
+  ],
+  "captions": [
+    [
+      {
+        "text": "Where",
+        "start": 0.2901,
+        "end": 0.4104,
+        "confidence": 0.9775716543197632
+      },
+      {
+        "text": "does",
+        "start": 0.4304,
+        "end": 0.5306,
+        "confidence": 0.9777977466583252
+      },
+      {
+        "text": "that",
+        "start": 0.5707,
+        "end": 0.711,
+        "confidence": 0.9990985244512558
+      },
+      {
+        "text": "setting",
+        "start": 0.8113,
+        "end": 1.0919,
+        "confidence": 0.9787320154053825
+      },
+      {
+        "text": "live?",
+        "start": 1.1721,
+        "end": 1.4527,
+        "confidence": 0.9843470454216003
+      }
+    ],
+    [
+      {
+        "text": "Ripgrep",
+        "start": 1.6131,
+        "end": 1.9739,
+        "confidence": 0.8555215978994966
+      },
+      {
+        "text": "searches",
+        "start": 2.0341,
+        "end": 2.3347,
+        "confidence": 0.963446356356144
+      },
+      {
+        "text": "your",
+        "start": 2.3748,
+        "end": 2.4751,
+        "confidence": 0.999854564666748
+      },
+      {
+        "text": "project",
+        "start": 2.5152,
+        "end": 2.896,
+        "confidence": 0.9998898846762521
+      }
+    ],
+    [
+      {
+        "text": "from",
+        "start": 2.9562,
+        "end": 3.0564,
+        "confidence": 0.970390796661377
+      },
+      {
+        "text": "the",
+        "start": 3.0965,
+        "end": 3.1566,
+        "confidence": 0.9996538956960043
+      },
+      {
+        "text": "terminal",
+        "start": 3.2168,
+        "end": 3.6177,
+        "confidence": 0.9686428382992744
+      },
+      {
+        "text": "and",
+        "start": 3.758,
+        "end": 3.8382,
+        "confidence": 0.9999011754989624
+      }
+    ],
+    [
+      {
+        "text": "shows",
+        "start": 3.8983,
+        "end": 4.199,
+        "confidence": 0.9904165029525757
+      },
+      {
+        "text": "matching",
+        "start": 4.2992,
+        "end": 4.6199,
+        "confidence": 0.9962484836578369
+      },
+      {
+        "text": "lines.",
+        "start": 4.7001,
+        "end": 5.081,
+        "confidence": 0.9306885123252868
+      }
+    ],
+    [
+      {
+        "text": "Say",
+        "start": 5.8822,
+        "end": 6.0026,
+        "confidence": 0.9992363055547079
+      },
+      {
+        "text": "you're",
+        "start": 6.0628,
+        "end": 6.2233,
+        "confidence": 0.9643399119377136
+      },
+      {
+        "text": "tracing",
+        "start": 6.2434,
+        "end": 6.6045,
+        "confidence": 0.9771026032311576
+      },
+      {
+        "text": "a",
+        "start": 6.6647,
+        "end": 6.6848,
+        "confidence": 0.9890496730804443
+      },
+      {
+        "text": "timeout.",
+        "start": 6.7651,
+        "end": 7.1262,
+        "confidence": 0.9806756547519139
+      }
+    ],
+    [
+      {
+        "text": "Search",
+        "start": 7.5075,
+        "end": 7.7081,
+        "confidence": 0.999956468741099
+      },
+      {
+        "text": "for",
+        "start": 7.7683,
+        "end": 7.8686,
+        "confidence": 0.9493619998296102
+      },
+      {
+        "text": "that",
+        "start": 7.9088,
+        "end": 8.0693,
+        "confidence": 0.9887116551399231
+      },
+      {
+        "text": "word,",
+        "start": 8.1495,
+        "end": 8.3702,
+        "confidence": 0.9981618374586105
+      }
+    ],
+    [
+      {
+        "text": "then",
+        "start": 8.4906,
+        "end": 8.6311,
+        "confidence": 0.9779868423938751
+      },
+      {
+        "text": "use",
+        "start": 8.8117,
+        "end": 8.912,
+        "confidence": 0.9999802907307943
+      },
+      {
+        "text": "the",
+        "start": 8.9923,
+        "end": 9.0524,
+        "confidence": 0.9993955492973328
+      },
+      {
+        "text": "filenames",
+        "start": 9.1327,
+        "end": 9.7347,
+        "confidence": 0.9068678749932183
+      }
+    ],
+    [
+      {
+        "text": "and",
+        "start": 9.8149,
+        "end": 9.8952,
+        "confidence": 0.9320115447044373
+      },
+      {
+        "text": "line",
+        "start": 9.9554,
+        "end": 10.1961,
+        "confidence": 0.9862692505121231
+      },
+      {
+        "text": "numbers",
+        "start": 10.2764,
+        "end": 10.6376,
+        "confidence": 0.962941689150674
+      },
+      {
+        "text": "to",
+        "start": 10.6978,
+        "end": 10.778,
+        "confidence": 0.9682501554489136
+      }
+    ],
+    [
+      {
+        "text": "open",
+        "start": 10.8984,
+        "end": 11.0589,
+        "confidence": 0.9985332787036896
+      },
+      {
+        "text": "the",
+        "start": 11.1191,
+        "end": 11.1793,
+        "confidence": 0.9996509750684103
+      },
+      {
+        "text": "relevant",
+        "start": 11.2395,
+        "end": 11.5806,
+        "confidence": 0.9957169368863106
+      },
+      {
+        "text": "code.",
+        "start": 11.6408,
+        "end": 11.9418,
+        "confidence": 0.9520835280418396
+      }
+    ],
+    [
+      {
+        "text": "If",
+        "start": 12.8236,
+        "end": 12.8637,
+        "confidence": 0.9999454021453857
+      },
+      {
+        "text": "the",
+        "start": 12.9238,
+        "end": 13.004,
+        "confidence": 0.9477969209353129
+      },
+      {
+        "text": "results",
+        "start": 13.0642,
+        "end": 13.405,
+        "confidence": 0.9741828186171395
+      },
+      {
+        "text": "are",
+        "start": 13.4651,
+        "end": 13.5453,
+        "confidence": 0.9846519033114115
+      }
+    ],
+    [
+      {
+        "text": "too",
+        "start": 13.6054,
+        "end": 13.7457,
+        "confidence": 0.9442897836367289
+      },
+      {
+        "text": "broad,",
+        "start": 13.8259,
+        "end": 14.1667,
+        "confidence": 0.9988375782966614
+      },
+      {
+        "text": "narrow",
+        "start": 14.3872,
+        "end": 14.728,
+        "confidence": 0.9938388268152872
+      },
+      {
+        "text": "the",
+        "start": 14.8082,
+        "end": 14.8884,
+        "confidence": 0.947874903678894
+      }
+    ],
+    [
+      {
+        "text": "search",
+        "start": 14.9485,
+        "end": 15.2091,
+        "confidence": 0.9902453124523163
+      },
+      {
+        "text": "to",
+        "start": 15.3094,
+        "end": 15.3695,
+        "confidence": 0.9999432563781738
+      },
+      {
+        "text": "Python",
+        "start": 15.4297,
+        "end": 15.8306,
+        "confidence": 0.9469500084718069
+      },
+      {
+        "text": "files.",
+        "start": 15.9308,
+        "end": 16.3317,
+        "confidence": 0.9670268177986145
+      }
+    ],
+    [
+      {
+        "text": "Or",
+        "start": 16.7327,
+        "end": 16.8129,
+        "confidence": 0.9645065665245056
+      },
+      {
+        "text": "match",
+        "start": 16.8931,
+        "end": 17.1136,
+        "confidence": 0.9999613285064697
+      },
+      {
+        "text": "an",
+        "start": 17.1737,
+        "end": 17.2138,
+        "confidence": 0.9775757491588593
+      },
+      {
+        "text": "exact",
+        "start": 17.294,
+        "end": 17.6348,
+        "confidence": 0.9994622349739075
+      }
+    ],
+    [
+      {
+        "text": "phrase",
+        "start": 17.7551,
+        "end": 18.1159,
+        "confidence": 0.9989775717258453
+      },
+      {
+        "text": "without",
+        "start": 18.1961,
+        "end": 18.4968,
+        "confidence": 0.9857135585376194
+      },
+      {
+        "text": "treating",
+        "start": 18.577,
+        "end": 18.8576,
+        "confidence": 0.9999175071716309
+      }
+    ],
+    [
+      {
+        "text": "punctuation",
+        "start": 18.9578,
+        "end": 19.6194,
+        "confidence": 0.9829859083349054
+      },
+      {
+        "text": "as",
+        "start": 19.7196,
+        "end": 19.7798,
+        "confidence": 0.9999664425849915
+      },
+      {
+        "text": "a",
+        "start": 19.8399,
+        "end": 19.8599,
+        "confidence": 0.9984880685806274
+      },
+      {
+        "text": "pattern.",
+        "start": 19.9,
+        "end": 20.2408,
+        "confidence": 0.9769004838807243
+      }
+    ],
+    [
+      {
+        "text": "One",
+        "start": 20.8816,
+        "end": 20.9819,
+        "confidence": 0.9999778668085734
+      },
+      {
+        "text": "catch:",
+        "start": 21.062,
+        "end": 21.3427,
+        "confidence": 0.9851079225540161
+      },
+      {
+        "text": "hidden",
+        "start": 21.4429,
+        "end": 21.7235,
+        "confidence": 0.9945744574069977
+      },
+      {
+        "text": "and",
+        "start": 21.8237,
+        "end": 21.8838,
+        "confidence": 0.9984521865844727
+      }
+    ],
+    [
+      {
+        "text": "ignored",
+        "start": 21.944,
+        "end": 22.3849,
+        "confidence": 0.9830984047480992
+      },
+      {
+        "text": "files",
+        "start": 22.4651,
+        "end": 22.8459,
+        "confidence": 0.9997874140739441
+      },
+      {
+        "text": "are",
+        "start": 22.9462,
+        "end": 23.0263,
+        "confidence": 0.9680801033973694
+      },
+      {
+        "text": "skipped",
+        "start": 23.0865,
+        "end": 23.4072,
+        "confidence": 0.953828147479466
+      }
+    ],
+    [
+      {
+        "text": "by",
+        "start": 23.4673,
+        "end": 23.5675,
+        "confidence": 0.9999871850013733
+      },
+      {
+        "text": "default.",
+        "start": 23.6677,
+        "end": 24.0887,
+        "confidence": 0.9929378799029759
+      }
+    ],
+    [
+      {
+        "text": "If",
+        "start": 24.4695,
+        "end": 24.5096,
+        "confidence": 0.9999189972877502
+      },
+      {
+        "text": "the",
+        "start": 24.5697,
+        "end": 24.6499,
+        "confidence": 0.9355579217274984
+      },
+      {
+        "text": "setting",
+        "start": 24.69,
+        "end": 24.9706,
+        "confidence": 0.9998428395816258
+      },
+      {
+        "text": "lives",
+        "start": 25.0307,
+        "end": 25.2512,
+        "confidence": 0.9698877573013306
+      }
+    ],
+    [
+      {
+        "text": "there,",
+        "start": 25.2913,
+        "end": 25.4917,
+        "confidence": 0.9998816967010498
+      },
+      {
+        "text": "change",
+        "start": 25.6721,
+        "end": 25.9728,
+        "confidence": 0.9991873602072397
+      },
+      {
+        "text": "the",
+        "start": 26.073,
+        "end": 26.1532,
+        "confidence": 0.999839206536611
+      },
+      {
+        "text": "search",
+        "start": 26.1933,
+        "end": 26.4338,
+        "confidence": 0.9996064205964407
+      }
+    ],
+    [
+      {
+        "text": "options",
+        "start": 26.5941,
+        "end": 26.9549,
+        "confidence": 0.9965107526097979
+      },
+      {
+        "text": "before",
+        "start": 27.0351,
+        "end": 27.3558,
+        "confidence": 0.9633437395095825
+      },
+      {
+        "text": "assuming",
+        "start": 27.436,
+        "end": 27.8168,
+        "confidence": 0.9809263721108437
+      },
+      {
+        "text": "it's",
+        "start": 27.897,
+        "end": 28.0173,
+        "confidence": 0.6767398437677912
+      },
+      {
+        "text": "missing.",
+        "start": 28.0774,
+        "end": 28.4181,
+        "confidence": 0.9278635552951268
+      }
+    ],
+    [
+      {
+        "text": "Ripgrep",
+        "start": 29.2594,
+        "end": 29.6405,
+        "confidence": 0.8375278264284134
+      },
+      {
+        "text": "is",
+        "start": 29.7609,
+        "end": 29.8211,
+        "confidence": 0.9863799512386322
+      },
+      {
+        "text": "open",
+        "start": 29.9815,
+        "end": 30.1821,
+        "confidence": 0.9968353360891342
+      },
+      {
+        "text": "source",
+        "start": 30.3226,
+        "end": 30.6636,
+        "confidence": 0.9943763911724091
+      }
+    ],
+    [
+      {
+        "text": "and",
+        "start": 30.804,
+        "end": 30.8842,
+        "confidence": 0.9957520564397176
+      },
+      {
+        "text": "written",
+        "start": 30.9645,
+        "end": 31.2253,
+        "confidence": 0.9748762505395072
+      },
+      {
+        "text": "in",
+        "start": 31.3055,
+        "end": 31.3456,
+        "confidence": 0.9986602365970612
+      },
+      {
+        "text": "Rust.",
+        "start": 31.4459,
+        "end": 31.7468,
+        "confidence": 0.9997698217630386
+      }
+    ],
+    [
+      {
+        "text": "Save",
+        "start": 32.0878,
+        "end": 32.2884,
+        "confidence": 0.9999618232250214
+      },
+      {
+        "text": "it",
+        "start": 32.3486,
+        "end": 32.3887,
+        "confidence": 0.9995267391204834
+      },
+      {
+        "text": "for",
+        "start": 32.4289,
+        "end": 32.5091,
+        "confidence": 0.9998008211453756
+      },
+      {
+        "text": "the",
+        "start": 32.5492,
+        "end": 32.6295,
+        "confidence": 0.9103047450383505
+      }
+    ],
+    [
+      {
+        "text": "next",
+        "start": 32.6696,
+        "end": 32.8702,
+        "confidence": 0.8929301500320435
+      },
+      {
+        "text": "unfamiliar",
+        "start": 33.0307,
+        "end": 33.5923,
+        "confidence": 0.9817407846450805
+      },
+      {
+        "text": "codebase,",
+        "start": 33.6926,
+        "end": 34.1941,
+        "confidence": 0.9724149033427238
+      },
+      {
+        "text": "and",
+        "start": 34.2744,
+        "end": 34.3546,
+        "confidence": 0.9999156395594279
+      }
+    ],
+    [
+      {
+        "text": "follow",
+        "start": 34.4148,
+        "end": 34.6756,
+        "confidence": 0.9704534709453583
+      },
+      {
+        "text": "DevLoot",
+        "start": 34.7759,
+        "end": 35.1971,
+        "confidence": 0.7024553260000955
+      },
+      {
+        "text": "for",
+        "start": 35.2573,
+        "end": 35.3576,
+        "confidence": 0.9975077708562216
+      },
+      {
+        "text": "more.",
+        "start": 35.3977,
+        "end": 35.6385,
+        "confidence": 0.8589290529489517
+      }
+    ]
+  ],
+  "masterSha256": "17a6abef04c14b2e6ba437a7b5611a956f8e34077c27d0455cc0aa0f6a4b9d27"
+}

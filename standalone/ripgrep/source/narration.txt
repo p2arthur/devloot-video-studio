@@ -1,0 +1,9 @@
+Where does that setting live? Ripgrep searches your project from the terminal and shows matching lines.
+
+Say you're tracing a timeout. Search for that word, then use the filenames and line numbers to open the relevant code.
+
+If the results are too broad, narrow the search to Python files. Or match an exact phrase without treating punctuation as a pattern.
+
+One catch: hidden and ignored files are skipped by default. If the setting lives there, change the search options before assuming it's missing.
+
+Ripgrep is open source and written in Rust. Save it for the next unfamiliar codebase, and follow DevLoot for more.

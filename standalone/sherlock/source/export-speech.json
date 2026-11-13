@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Search several usernames together, narrow the check to specific sites, and export results as a spreadsheet.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Sherlock is open source, written in Python. Save it for your next digital footprint check, and follow DevLoot for more.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

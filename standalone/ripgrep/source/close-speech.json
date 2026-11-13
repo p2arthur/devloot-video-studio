@@ -1,0 +1,8 @@
+{
+  "model": "mlx-audio",
+  "voice": "am_puck",
+  "input": "Ripgrep is open source and written in Rust. Save it for the next unfamiliar codebase, and follow DevLoot for more.",
+  "response_format": "wav",
+  "speed": 1.04,
+  "language": "en"
+}

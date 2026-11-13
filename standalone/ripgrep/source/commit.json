@@ -1,0 +1,30 @@
+{
+  "sha": "178cc027e283fd965cb72d0a7395b219eada170c",
+  "html_url": "https://github.com/BurntSushi/ripgrep/commit/178cc027e283fd965cb72d0a7395b219eada170c",
+  "commit": {
+    "author": {
+      "name": "Mohammad AbuNemeh",
+      "email": "mabunemeh@gmail.com",
+      "date": "2026-11-09T20:53:12Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-09T20:53:12Z"
+    },
+    "message": "ignore: respect custom filters with a maximum file size (#3599)\n\nDo not return early for files within the size limit, so the custom entry filter is still applied. Cover sequential and parallel walkers with zero and nonzero size limits, nested files and rejected directories.\n\nPR #3599",
+    "tree": {
+      "sha": "c7f1bd0da7cc0b31f1819ffb22f27aa4f54d3413",
+      "url": "https://api.github.com/repos/BurntSushi/ripgrep/git/trees/c7f1bd0da7cc0b31f1819ffb22f27aa4f54d3413"
+    },
+    "url": "https://api.github.com/repos/BurntSushi/ripgrep/git/commits/178cc027e283fd965cb72d0a7395b219eada170c",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8jK4CRC1aQ7uu5UhlAAAliYQAKpUuB+0v9BkCfsoykDoWNLr\nNwHvaae6dVjvrghA06XZ1QGxdNR9Dkd5MbX0fGkc/7rY65J6Osf/tHV8Fmii4zVN\ni1egBi47TXV4LpttXZ5+l7RCR8dtqce35PDvt7QZ2KNsqbMyu6dkG0N1JblcbM9c\ns/mhnxCxR9NLigV5JTDz/M8mK5rPbN9M2icIVsSfm2Z6EvIILPqTOi/UGavB38zi\nzU5PM2ws+k3uKHXxl4cG7QoZz/H9q/AWCKxDeHdeJysG+3Rsn/u6mLOOtRMQumLU\nsqMnfxSzljm4W35Q4+48PFrYFbSmEbb+iNweUcN5nex9fsM6QpvPMJzlqtf01OsE\nJ+xdWfp33YVXR1q4/xa3rHrjLNf1XCFy/T0FMLP1wP8qoCT2UdG070KhKnh8Ij80\n5OrvM3gkKz5Tio992KRgivje8U9t6lTL/uu+uKW9BVSVcD7SRLeiZnTeM40GTYr7\npUTNLaCtY4mBuu/nVYHGrbjOws8iko7vIwP/a3Nxy5xwuxJcQcHz8KrQLW19FB6g\nFqVLq8JJo6AMX5CCVfhayP37bE6l0qn7vetyPIu/7ZVRTLAwzLoFH8xLd+ws2GlV\n+I7OrzmcDAksMKVm6faiIXjvjigQbXk3xt0T1SPvBdAuwCq2kJGa+TDalEv8133F\nnXWC42I2x/GelWujupgF\n=JxXP\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree c7f1bd0da7cc0b31f1819ffb22f27aa4f54d3413\nparent 91f5d22ef48bde459d90a8c7dbeab416e97d0f2b\nauthor Mohammad AbuNemeh <mabunemeh@gmail.com> 1794257592 +0400\ncommitter GitHub <noreply@github.com> 1794257592 -0500\n\nignore: respect custom filters with a maximum file size (#3599)\n\nDo not return early for files within the size limit, so the custom entry filter is still applied. Cover sequential and parallel walkers with zero and nonzero size limits, nested files and rejected directories.\n\nPR #3599",
+      "verified_at": "2026-11-09T20:53:12Z"
+    }
+  }
+}
