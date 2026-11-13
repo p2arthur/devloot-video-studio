@@ -1,0 +1,160 @@
+{
+  "name": "DevLoot crow sticker animations",
+  "width": 512,
+  "height": 512,
+  "format": "PNG with transparency",
+  "ticksPerSecond": 8,
+  "source": "DevLoot Humble Beginnings / Pioneer sticker",
+  "animations": {
+    "talking": {
+      "description": "Six beak positions for speech.",
+      "playback": "loop",
+      "frames": [
+        {
+          "file": "talking/01.png",
+          "ticks": 1
+        },
+        {
+          "file": "talking/02.png",
+          "ticks": 1
+        },
+        {
+          "file": "talking/03.png",
+          "ticks": 1
+        },
+        {
+          "file": "talking/04.png",
+          "ticks": 1
+        },
+        {
+          "file": "talking/05.png",
+          "ticks": 1
+        },
+        {
+          "file": "talking/06.png",
+          "ticks": 1
+        }
+      ]
+    },
+    "thinking": {
+      "description": "Eyes glance up, squint, and return.",
+      "playback": "loop",
+      "frames": [
+        {
+          "file": "thinking/01.png",
+          "ticks": 3
+        },
+        {
+          "file": "thinking/02.png",
+          "ticks": 2
+        },
+        {
+          "file": "thinking/03.png",
+          "ticks": 2
+        },
+        {
+          "file": "thinking/04.png",
+          "ticks": 4
+        },
+        {
+          "file": "thinking/05.png",
+          "ticks": 2
+        },
+        {
+          "file": "thinking/06.png",
+          "ticks": 3
+        }
+      ]
+    },
+    "learning": {
+      "description": "Reads a notebook and looks up with a smile.",
+      "playback": "loop",
+      "frames": [
+        {
+          "file": "learning/01.png",
+          "ticks": 3
+        },
+        {
+          "file": "learning/02.png",
+          "ticks": 2
+        },
+        {
+          "file": "learning/03.png",
+          "ticks": 3
+        },
+        {
+          "file": "learning/04.png",
+          "ticks": 2
+        },
+        {
+          "file": "learning/05.png",
+          "ticks": 4
+        },
+        {
+          "file": "learning/06.png",
+          "ticks": 2
+        }
+      ]
+    },
+    "surprise": {
+      "description": "A wide-eyed double take that settles back to rest.",
+      "playback": "once",
+      "frames": [
+        {
+          "file": "surprise/01.png",
+          "ticks": 2
+        },
+        {
+          "file": "surprise/02.png",
+          "ticks": 1
+        },
+        {
+          "file": "surprise/03.png",
+          "ticks": 3
+        },
+        {
+          "file": "surprise/04.png",
+          "ticks": 2
+        },
+        {
+          "file": "surprise/05.png",
+          "ticks": 2
+        },
+        {
+          "file": "surprise/06.png",
+          "ticks": 3
+        }
+      ]
+    },
+    "idle": {
+      "description": "An attentive hold with a short blink.",
+      "playback": "loop",
+      "frames": [
+        {
+          "file": "idle/01.png",
+          "ticks": 8
+        },
+        {
+          "file": "idle/02.png",
+          "ticks": 2
+        },
+        {
+          "file": "idle/03.png",
+          "ticks": 1
+        },
+        {
+          "file": "idle/04.png",
+          "ticks": 1
+        },
+        {
+          "file": "idle/05.png",
+          "ticks": 1
+        },
+        {
+          "file": "idle/06.png",
+          "ticks": 8
+        }
+      ]
+    }
+  }
+}

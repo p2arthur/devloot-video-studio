@@ -1,0 +1,37 @@
+import type { MotionCandidate } from './motion';
+
+export const sherlockMotionCandidate: MotionCandidate = {
+  id: 'sherlock', name: 'Sherlock', repo: 'sherlock-project/sherlock',
+  commit: 'c588d7c8b476df9f9c84912a05d1430fb8cdcdae', readmePath: 'docs/README.md',
+  category: 'Username discovery', color: '#94c5bc', license: 'LICENSE',
+  credits: 'Published example and source · Sherlock Project · MIT',
+  pitch: 'Check your own username across sites, inspect matching profile links, and export a list for review. Matching handles do not establish identity.',
+  poster: 'docs/images/demo.png',
+  assets: [
+    { label: 'Published terminal example', path: 'docs/images/demo.png' },
+    { label: 'Repository README', path: 'docs/README.md', sourceView: 'readme' },
+    { label: 'README · Export and site filters', path: 'docs/README.md', sourceView: { from: 82, to: 84 } },
+    { label: 'sherlock.py · Result reliability', path: 'sherlock_project/sherlock.py', sourceView: { from: 382, to: 386 } },
+    { label: 'README · Several usernames', path: 'docs/README.md', sourceView: { from: 55, to: 60 } },
+  ],
+  beats: [
+    { label: 'Hook', headline: 'Where is your username?',
+      narration: 'Want to see where your username shows up? Sherlock checks the same handle across more than four hundred social networks.',
+      evidence: 'The pinned README describes searching by username across 400+ social networks.', source: 'docs/README.md', assets: [0] },
+    { label: 'Inside', headline: 'Start with your own handle.',
+      narration: 'Start with one of your own usernames. Its published terminal example shows a list of matching profile links you can open and inspect.',
+      evidence: 'The published terminal example lists matching profile URLs. This is project example footage, not a new search.', source: 'docs/images/demo.png', assets: [0] },
+    { label: 'Gallery', headline: 'Filter. Export. Review.',
+      narration: 'You can check several handles together, narrow the search to specific sites, and export the results as a spreadsheet.',
+      evidence: 'General usage supports multiple usernames. The help lists site filters and CSV/XLSX exports.', source: 'docs/README.md#general-usage', assets: [2, 4] },
+    { label: 'Use', headline: 'A match is a lead.',
+      narration: 'Treat matches as leads. Different people can use the same handle, and the source code notes that site protections can cause false positives and negatives.',
+      evidence: 'The tool matches usernames, not verified identity. Source comments at lines 382–386 describe false positives and negatives caused by site protections.', source: 'sherlock_project/sherlock.py#L382-L386', assets: [3] },
+    { label: 'Output', headline: 'Verify each result.',
+      narration: 'For a first pass, choose a few sites and verify each result. This Python project has an MIT license and supports Docker.',
+      evidence: 'Repository metadata identifies Python; the README documents site filters, Docker installation, and the MIT license.', source: 'docs/README.md', assets: [0, 1] },
+    { label: 'Close', headline: 'Explore Sherlock',
+      narration: 'Follow for more open source projects explained.',
+      evidence: 'Publisher invitation to follow DevLoot.', source: 'docs/README.md', assets: [0] },
+  ],
+};
