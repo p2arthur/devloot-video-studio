@@ -1,6 +1,6 @@
 ---
 name: devloot-blog-editorial
-description: Draft, revise, and review DevLoot blog posts, open source guides, and long-form repository companions. Use for search intent, actionable examples, source checks, Ghost metadata, and contextual DevLoot Pro recommendations. Keep video narration and DM quick-starts separate.
+description: Draft, revise, and review DevLoot blog posts, open source guides, and long-form repository companions. Use for search intent, actionable examples, source checks, Ghost metadata, and reader-specific next steps for Radar Weekly, bounty discovery, or DevLoot Pro. Keep video narration and DM quick-starts separate.
 ---
 
 Write to the developer or maintainer trying to make one decision or complete one task. Open with the answer and the result they can expect to produce. Use direct, plain language. Let the reader's task determine the order of the sections.
@@ -18,6 +18,18 @@ Write to the developer or maintainer trying to make one decision or complete one
 - Write the H1, meta title, description, and opening to answer the same search intent. Use the repo name and task where natural. Make the meta description a complete sentence or two that describes the actual takeaway. Write a short, readable slug for a new post; preserve the published slug when revising.
 - Use descriptive headings and link to relevant companion guides at the point where the reader needs them. Avoid repeating the excerpt in the opening. Length, FAQ markup, and keyword repetition are not ranking shortcuts.
 - Let Ghost handle the canonical URL, dates, author, and structured data. Keep existing bylines and published URLs on revisions. For publication review, verify the body and excerpt, citations, internal links, archive placement, and rendered title and description. The Studio saves drafts.
+
+## Give the reader a reason to take the next step
+
+Keep the result the title promised available in the guide. When adding depth, answer the next question a reader is likely to face. Show a realistic failure, the observable clue that distinguishes it from another cause, and what to try next. Label a walkthrough based on documentation accordingly.
+
+Choose the closing action by asking what someone who just finished the task would want tomorrow. A developer trying a repository may want another useful tool on Friday. Someone looking for paid work can inspect a current bounty immediately. A maintainer choosing a workflow may benefit from a specific product link. Keep secondary destinations quiet and let the existing article template supply the signup form and trends invitation.
+
+During Ghost publication, use a short excerpt from a verifiably published Radar Weekly issue when relevant. An alternative is a clearly labeled Radar observation with the repository, snapshot date, measurement window, and one practical reason to look. Check the source and retain it with editorial notes. An appearance in Radar does not establish inclusion in a particular email issue. When the only evidence is a README, use the theme’s standard invitation. Never invent rankings, subscriber counts, endorsements, or urgency.
+
+The article theme reads the description of an internal tag named `#radar-example-<repo>` as the sample beside the form. Use one such tag per sampled article and plain text in its description. For example, a verified T3 Code observation can connect star growth with picking up an agent session from a phone. Use `#bounty-board` when browsing funded listings is the reader’s next step. Preserve existing tags and check the rendered closing on mobile. Studio drafts can leave these publication choices to the editor.
+
+For a conversion review, compare sessions that saw the form with sessions that submitted a request. Use the subscription record to count confirmations separately and identify which stages support article-level attribution. With little traffic, pool related guides, report the counts and avoid naming a winning headline from a handful of visits.
 
 ## Recommend DevLoot Pro when it fits
 
