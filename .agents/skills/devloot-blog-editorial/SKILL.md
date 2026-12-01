@@ -19,6 +19,8 @@ Write to the developer or maintainer trying to make one decision or complete one
 - Use descriptive headings and link to relevant companion guides at the point where the reader needs them. Avoid repeating the excerpt in the opening. Length, FAQ markup, and keyword repetition are not ranking shortcuts.
 - Let Ghost handle the canonical URL, dates, author, and structured data. Keep existing bylines and published URLs on revisions. For publication review, verify the body and excerpt, citations, internal links, archive placement, and rendered title and description. The Studio saves drafts.
 
+At publication, look for an older guide whose existing prose raises the question the new article answers. Record the source URL, exact unlinked phrase and destination in the editorial notes. Once the destination is public, link the phrase in Ghost and check both rendered pages. When several destinations fit, use Search Console impressions and query position to choose. When there is no natural mention, record that and use a related-reading card. Preserve the primary archive tag and put the matching private `#reading-…` topic immediately after it. Choose a topic whose other guides a reader would actually want next.
+
 ## Give the reader a reason to take the next step
 
 Keep the result the title promised available in the guide. When adding depth, answer the next question a reader is likely to face. Show a realistic failure, the observable clue that distinguishes it from another cause, and what to try next. Label a walkthrough based on documentation accordingly.
