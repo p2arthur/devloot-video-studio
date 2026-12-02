@@ -15,6 +15,10 @@ Write to the developer or maintainer trying to make one decision or complete one
 
 ## Search and publication
 
+Before proposing a search-led post or refresh, record the reader’s question, the canonical URL already appearing for it, the Search Console date window, query and page filters, clicks, impressions, CTR and average position when available. Distinguish preliminary 24-hour data from completed dates. Check both directions: which queries show a page, and which pages show for the same query. Retain repository names that express the task. Report site-brand navigation separately. Query rows can omit searches; attribute clicks only at the granularity reported.
+
+Use that brief to choose a refresh, a contextual link, a distinct new guide, or time to observe a recent edit. Name what the existing page still leaves unanswered. Keep a new angle with no direct query evidence labeled as an editorial hypothesis. When Studio receives only pinned repository sources, keep that limitation visible in editorial notes and verify demand against Search Console at publication. Use natural anchors, verify each live destination, and record the metric and date against which the change can later be judged.
+
 - Write the H1, meta title, description, and opening to answer the same search intent. Use the repo name and task where natural. Make the meta description a complete sentence or two that describes the actual takeaway. Write a short, readable slug for a new post; preserve the published slug when revising.
 - Use descriptive headings and link to relevant companion guides at the point where the reader needs them. Avoid repeating the excerpt in the opening. Length, FAQ markup, and keyword repetition are not ranking shortcuts.
 - Let Ghost handle the canonical URL, dates, author, and structured data. Keep existing bylines and published URLs on revisions. For publication review, verify the body and excerpt, citations, internal links, archive placement, and rendered title and description. The Studio saves drafts.
